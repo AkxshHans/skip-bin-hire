@@ -2,917 +2,391 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Value Skip Bin Hire | Skip Bins for Homes, Builders &amp; Businesses</title>
-<meta name="claude:search" content="Marketing website for Value Skip Bin Hire. Browse skip sizes from 2m³ to 12m³ with filters, see what waste is accepted, add equipment hire, follow a four-step process carousel, read the FAQ and request a free quote. Forest green and amber styling with serif headings and animated reveals.">
-<meta name="description" content="Value Skip Bin Hire: skip bins from 2m³ to 12m³ for homes, renovations, businesses and building sites, with clear quotes and optional equipment hire.">
-<meta name="theme-color" content="#1F3B2D">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Value Skip Bin | Skip Hire for Homes, Builders and Businesses</title>
+<meta name="claude:search" content="Multi-page marketing website for Value Skip Bin, a skip hire company, with pages for skip sizes, what goes in a skip, about, FAQ and a quote form. A sliding photo hero, a skip size guide with a job-based size picker, what can and cannot go in a skip, how booking works, FAQs and a quote form. Clean white and sky-blue corporate design with pill buttons, like a waste management company site.">
+<meta name="description" content="Value Skip Bin supplies skip bins for house clear-outs, garden waste, renovations and building sites.">
+<meta name="theme-color" content="#44A5DF">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/favicon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Montserrat:wght@600;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "name": "Value Skip Bin Hire", "description": "Skip bin hire from 2m³ to 12m³ for homes, businesses and building sites, with optional equipment hire."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I choose the right skip size?", "acceptedAnswer": {"@type": "Answer", "text": "Think about how much waste you have and what it's made of. Small clear-outs suit the 2–4m³ bins, renovations suit 6–8m³, and building work usually needs 9–12m³. If you're between sizes, go up one. Tell us about the job in the quote form and we'll recommend one."}}, {"@type": "Question", "name": "What can I put in a skip bin?", "acceptedAnswer": {"@type": "Answer", "text": "Most household, garden and building waste is fine, including furniture, green waste, timber, plasterboard and general renovation debris. Items like asbestos, gas bottles, paint and liquids, chemicals, batteries and food waste can't go in."}}, {"@type": "Question", "name": "Can I put concrete, bricks or soil in the bin?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, but these materials are very heavy, so they're usually loaded into smaller bins to stay within safe weight limits. Let us know what you're disposing of and we'll point you to the right size."}}, {"@type": "Question", "name": "Do I need a permit to place a bin?", "acceptedAnswer": {"@type": "Answer", "text": "If the bin stays on your own property, usually not. If it needs to go on a road, footpath or nature strip, your local council may require a permit. Check with your council before booking."}}, {"@type": "Question", "name": "How long can I keep the bin?", "acceptedAnswer": {"@type": "Answer", "text": "Hire periods depend on the size and your job. Tell us how long you expect the project to take when you request a quote and we'll work it out with you."}}, {"@type": "Question", "name": "Can I hire equipment with my bin?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We can add equipment such as mini excavators, a track loader, a mini dumper, wheelbarrows and trolleys to your hire. Select equipment in the quote form."}}]}]}</script>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
+/* Design plan: Renier-style corporate waste-services layout. Sky-blue top bar and footer, white header, pale-blue pill buttons, grey card band.
+   Layout: 1270px container, banner hero with slider, two-column About with giant mark, 3 flat cards, four-column footer. */
 :root{
-  --bg:#F2F1ED; --raised:#E8E6DF; --white:#FFFFFF; --line:#E2E0D8;
-  --ink:#283032; --ink-soft:#4C5452; --muted:#7D8380;
-  --forest:#1F3B2D; --forest-2:#2D4B3A; --forest-deep:#17291F;
-  --leaf:#568E4F; --snow:#5EA2D5; --broom:#593716;
-  --cream:#F2F1ED;
-  --serif:'Newsreader',Georgia,serif; --sans:'Inter Tight',system-ui,-apple-system,sans-serif;
-  --script:'Nothing You Could Do',cursive; --logo:'Montserrat',system-ui,sans-serif;
-  --gutter:clamp(20px,2.75vw,52px); --gap:clamp(14px,1.45vw,27px); --header:88px;
-  --ease:cubic-bezier(.22,1,.36,1);
+  --sky:#44A5DF; --sky2:#5EB1E3; --sky3:#51ABE1; --brand:#0D94EE; --deep:#0A5E99;
+  --pale:#8FD4FF; --mist:#E1F4FF; --bg:#FFFFFF; --grey:#F7F8F8; --line:#E3E7EA;
+  --ink:#1D1D1D; --ink2:#4B5258; --ink3:#7A838B;
+  --font:"Albert Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --wrap:1270px; --gut:48px; --hdr:88px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:var(--header)}
-body{background:var(--bg);color:var(--ink-soft);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img,video{display:block;max-width:100%}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hdr) + 12px);-webkit-text-size-adjust:100%}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);font-size:16px;line-height:1.6;font-weight:400;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-.wrap{padding-inline:var(--gutter)}
-h1,h2,h3,.serif{font-family:var(--serif);font-weight:300;color:var(--ink);letter-spacing:-.02em;font-optical-sizing:auto}
-em{font-style:italic}
-.script{font-family:var(--script);font-size:clamp(18px,1.3vw,23px);color:var(--forest-2);display:block;margin-bottom:14px;transform:rotate(-2deg);letter-spacing:.01em}
-.h2{font-size:clamp(40px,4.3vw,82px);line-height:1.03}
-.h2-md{font-size:clamp(36px,3.4vw,64px);line-height:1.04}
-.lede{max-width:540px;margin-inline:auto;color:var(--ink-soft)}
-.center{text-align:center}
-.section{padding-block:clamp(90px,10vw,190px)}
-
-/* ---------- buttons ---------- */
-.btn{display:inline-flex;align-items:center;gap:14px;height:50px;padding:0 26px;border-radius:999px;font-size:15px;font-weight:500;white-space:nowrap;transition:background .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease),transform .35s var(--ease)}
-.btn-solid{background:var(--forest);color:var(--cream)}
-.btn-solid:hover{background:var(--forest-deep)}
-.btn-cream{background:var(--cream);color:var(--forest)}
-.btn-cream:hover{background:#fff}
-.btn-line{border:1px solid var(--ink);color:var(--ink);padding-right:10px}
-.btn-line:hover{background:var(--ink);color:var(--cream)}
-.btn-line-light{border:1px solid rgba(242,241,237,.85);color:var(--cream)}
-.btn-line-light:hover{background:var(--cream);color:var(--forest)}
-.dot-circle{width:32px;height:32px;border-radius:50%;border:1px dotted currentColor;display:grid;place-items:center;flex:none;transition:transform .5s var(--ease)}
-.btn:hover .dot-circle{transform:translateX(3px)}
-.dot-circle svg{width:14px;height:14px}
-.btn-sm{height:42px;padding:0 20px;font-size:14px}
-
-/* ---------- header ---------- */
-.hdr{position:fixed;inset:0 0 auto;z-index:50;height:var(--header);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding-inline:var(--gutter);color:var(--cream);border-bottom:1px solid rgba(242,241,237,.18);transition:background .45s var(--ease),color .45s var(--ease),border-color .45s var(--ease);--house:var(--cream);--word:var(--cream);--sub:rgba(242,241,237,.85)}
-.hdr.solid{background:rgba(242,241,237,.96);backdrop-filter:blur(10px);color:var(--ink);border-color:var(--line);--house:var(--leaf);--word:var(--leaf);--sub:var(--ink)}
-.nav{display:flex;gap:26px;font-size:15px}
-.nav a{position:relative;padding-block:6px}
-.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease)}
-.nav a:hover::after{transform:scaleX(1);transform-origin:left}
-.brand{display:flex;align-items:center;gap:12px}
-.brand svg{width:44px;height:40px;flex:none}
-.brand-text{display:flex;flex-direction:column;line-height:1}
-.brand-name{font:700 19px/1 var(--logo);letter-spacing:.02em;color:var(--word);transition:color .45s}
-.brand-sub{font:600 8.6px/1 var(--logo);letter-spacing:.32em;color:var(--sub);margin-top:5px;transition:color .45s}
-.hdr-right{display:flex;align-items:center;justify-content:flex-end;gap:22px}
-.call-link{display:flex;align-items:center;gap:9px;font-size:15px}
-.call-link svg{width:17px;height:17px}
-.hdr .btn-quote{background:var(--cream);color:var(--forest)}
-.hdr.solid .btn-quote{background:var(--forest);color:var(--cream)}
-.menu-btn{display:none;width:44px;height:44px;place-items:center}
-.menu-btn span{display:block;width:22px;height:1.5px;background:currentColor;position:relative}
-.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:22px;height:1.5px;background:currentColor}
-.menu-btn span::before{top:-7px}.menu-btn span::after{top:7px}
-.mobile-nav{position:fixed;inset:0;z-index:60;background:var(--forest);color:var(--cream);padding:110px var(--gutter) 40px;display:flex;flex-direction:column;gap:6px;transform:translateY(-100%);transition:transform .7s var(--ease)}
-.mobile-nav.open{transform:none}
-.mobile-nav a{font:300 40px/1.25 var(--serif)}
-.mobile-nav .close{position:absolute;top:22px;right:var(--gutter);font-size:15px;border:1px solid rgba(242,241,237,.5);border-radius:999px;padding:10px 18px}
-
-/* ---------- hero ---------- */
-.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;color:var(--cream)}
-.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:heroZoom 2.6s var(--ease) forwards}
-@keyframes heroZoom{to{transform:scale(1)}}
-.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
-  linear-gradient(180deg,rgba(14,22,17,.55) 0%,rgba(14,22,17,0) 22%),
-  linear-gradient(0deg,rgba(14,22,17,.86) 0%,rgba(14,22,17,.45) 38%,rgba(14,22,17,0) 66%),
-  linear-gradient(90deg,rgba(14,22,17,.45) 0%,rgba(14,22,17,0) 55%)}
-.hero-inner{position:absolute;z-index:2;left:var(--gutter);right:var(--gutter);bottom:clamp(40px,6vh,64px);display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
-.hero h1{color:var(--cream);font-size:clamp(54px,6.4vw,124px);line-height:.98;letter-spacing:-.03em}
-.hero-sub{font-size:clamp(17px,1.25vw,22px);line-height:1.45;max-width:560px;margin-top:26px;color:rgba(242,241,237,.92)}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.scroll-cue{display:flex;align-items:center;gap:16px;font-size:15px;flex:none}
-.scroll-cue .ring{width:58px;height:58px;border-radius:50%;border:1px dashed rgba(242,241,237,.7);display:grid;place-items:center;animation:spin 18s linear infinite}
-.scroll-cue .ring svg{width:16px;animation:spin 18s linear infinite reverse}
-@keyframes spin{to{transform:rotate(360deg)}}
-.rating-chip{display:inline-flex;align-items:center;gap:10px;font-size:14px;margin-bottom:26px;padding:8px 16px 8px 12px;border-radius:999px;background:rgba(242,241,237,.14);backdrop-filter:blur(8px);border:1px solid rgba(242,241,237,.25)}
-.stars{color:#F2C14E;letter-spacing:2px;font-size:14px}
-
-/* line mask reveal */
-.ln{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
-.ln>span{display:inline-block;transform:translateY(105%);transition:transform 1.2s var(--ease)}
-.in .ln>span,.ln.in>span{transform:none}
-.ln:nth-child(2)>span{transition-delay:.12s}.ln:nth-child(3)>span{transition-delay:.24s}
-
-/* scroll reveals */
-.rv{opacity:0;transform:translateY(34px);transition:opacity 1s var(--ease),transform 1.1s var(--ease)}
-.rv.in{opacity:1;transform:none}
-.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}.rv.d4{transition-delay:.4s}.rv.d5{transition-delay:.5s}
-
-/* ---------- image slots ---------- */
-.slot{position:relative;background:var(--raised);overflow:hidden;cursor:pointer;
-  background-image:repeating-linear-gradient(135deg,rgba(40,48,50,.045) 0 1px,transparent 1px 14px)}
-.slot>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
-.slot .slot-label{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;text-align:center;font-size:13px;color:var(--muted);letter-spacing:.01em}
-.slot .slot-label svg{width:30px;height:30px;opacity:.6}
-.slot .slot-label b{font-weight:500;color:var(--ink-soft);font-size:14px}
-.slot.has-img .slot-label{display:none}
-.slot.dark{background-color:#2A3A31;background-image:repeating-linear-gradient(135deg,rgba(242,241,237,.05) 0 1px,transparent 1px 14px)}
-.slot.dark .slot-label{color:rgba(242,241,237,.55);justify-content:flex-start;padding-top:22%}
-.slot.dark .slot-label b{color:rgba(242,241,237,.8)}
-
-/* ---------- intro ---------- */
-.intro{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);align-items:center}
-.intro-text{padding-left:clamp(0px,4.5vw,80px);max-width:700px}
-.intro-text p.statement{font:300 clamp(28px,2.35vw,44px)/1.17 var(--serif);color:var(--ink);letter-spacing:-.012em}
-.intro-text .btn{margin-top:44px}
-.stack{position:relative;height:clamp(460px,52vw,860px)}
-.stack .s1{position:absolute;left:0;top:0;width:58%;height:84%}
-.stack .s2{position:absolute;right:6%;top:9%;width:58%;height:91%;box-shadow:0 0 0 0 transparent}
-.seal{position:absolute;right:2%;bottom:3%;width:clamp(120px,10vw,172px);aspect-ratio:1;border-radius:50%;background:var(--forest);color:var(--cream);display:grid;place-items:center;text-align:center;z-index:3}
-.seal svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 28s linear infinite}
-.seal strong{font:300 clamp(30px,2.6vw,46px)/1 var(--serif)}
-.seal small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-top:4px;opacity:.8}
-
-/* ---------- trust strip ---------- */
-.trust{display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.trust div{padding:34px 22px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
-.trust div:first-child{border-left:0}
-.trust svg{width:26px;height:26px;color:var(--leaf)}
-.trust span{font-size:15px;line-height:1.35;color:var(--ink)}
-
-/* ---------- services ---------- */
-.sec-head{max-width:760px;margin:0 auto clamp(56px,6vw,90px);text-align:center}
-.sec-head .lede{margin-top:28px}
-.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(40px,4vw,64px) var(--gap)}
-.svc-media{position:relative;aspect-ratio:4/5;overflow:hidden;color:var(--cream)}
-.svc-media .slot{position:absolute;inset:0}
-.svc-media:hover .slot>img{transform:scale(1.05)}
-.svc-media::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(14,22,17,.82) 0%,rgba(14,22,17,.35) 42%,rgba(14,22,17,0) 68%);pointer-events:none}
-.svc-badge{position:absolute;top:18px;left:18px;z-index:2;background:var(--forest);color:var(--cream);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:2px}
-.svc-over{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:0 28px 36px;text-align:center;display:flex;flex-direction:column;align-items:center;pointer-events:none}
-.svc-over .season{display:flex;align-items:center;gap:7px;font-size:14px;margin-bottom:10px}
-.svc-over .season svg{width:15px;height:15px}
-.svc-over h3{color:var(--cream);font-size:clamp(32px,2.3vw,44px);line-height:1.06}
-.svc-over .btn{margin-top:24px;pointer-events:auto}
-.svc-body{padding-top:24px}
-.svc-body p{color:var(--ink-soft);max-width:520px}
-.svc-list{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.svc-list li{font-size:13.5px;padding:5px 13px;border-radius:999px;background:var(--raised);color:var(--ink)}
-
-/* ---------- then & now ---------- */
-.filters{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:-30px 0 54px}
-.filters button{font-size:14px;padding:9px 18px;border-radius:999px;border:1px solid var(--line);color:var(--ink);transition:all .35s var(--ease)}
-.filters button:hover{border-color:var(--ink)}
-.filters button.on{background:var(--forest);border-color:var(--forest);color:var(--cream)}
-.tn-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(36px,3.4vw,56px) var(--gap)}
-.tn-item.feature{grid-column:span 2;grid-row:span 2}
-.tn-item.hide{display:none}
-.tn-grid{grid-auto-flow:dense}
-.tn-cap{padding-top:20px}
-.tn-cap .cat{display:flex;gap:8px;flex-wrap:wrap}
-.tn-cap .cat span{font-size:13px;padding:4px 12px;border-radius:999px;background:var(--raised);color:var(--ink)}
-.tn-cap h3{font-size:clamp(24px,1.6vw,30px);line-height:1.15;margin-top:12px}
-.tn-cap p{font-size:15px;margin-top:6px;max-width:520px}
-.tn-item.feature h3{font-size:clamp(30px,2.3vw,42px)}
-
-/* ---------- reviews ---------- */
-.rev{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);min-height:clamp(560px,46vw,860px)}
-.rev-panel{background:var(--forest-2);color:var(--cream);padding:clamp(40px,5vw,96px) clamp(30px,3.5vw,64px);display:flex;flex-direction:column;position:relative}
-.rev-top{display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:14px;opacity:.9}
-.g-mark{display:flex;align-items:center;gap:10px}
-.g-mark svg{width:20px;height:20px}
-.rev-slides{position:relative;flex:1;margin-top:clamp(40px,4vw,70px)}
-.rev-slide{position:absolute;inset:0;opacity:0;transform:translateY(16px);transition:opacity .8s var(--ease),transform .9s var(--ease);pointer-events:none}
-.rev-slide.on{opacity:1;transform:none;pointer-events:auto}
-.rev-slide blockquote{font:300 clamp(24px,2vw,36px)/1.28 var(--serif);letter-spacing:-.01em;color:var(--cream);max-width:760px}
-.rev-meta{margin-top:30px;font-size:15px;display:flex;align-items:center;gap:14px}
-.avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:500;color:#fff;flex:none}
-.rev-meta small{display:block;opacity:.7;font-size:13px}
-.rev-nav{display:flex;align-items:center;gap:12px;margin-top:30px}
-.rev-nav button{width:48px;height:48px;border-radius:50%;border:1px dotted rgba(242,241,237,.7);display:grid;place-items:center;transition:background .3s}
-.rev-nav button:hover{background:rgba(242,241,237,.12)}
-.rev-nav svg{width:15px}
-.rev-count{margin-left:10px;font-size:14px;opacity:.75;font-variant-numeric:tabular-nums}
-.rev-nav .btn{margin-left:auto}
-.rev .slot{height:100%;min-height:420px}
-
-/* ---------- owner ---------- */
-.owner{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,6vw,120px);align-items:center}
-.owner-photo{position:relative}
-.owner-photo .slot{aspect-ratio:4/5}
-.owner-photo figcaption{margin-top:16px;font-size:14px;color:var(--muted)}
-.owner-text p{margin-top:22px;max-width:620px}
-.owner-text p.big{font:300 clamp(24px,1.8vw,32px)/1.3 var(--serif);color:var(--ink);margin-top:34px}
-.signature{font-family:var(--script);font-size:clamp(34px,2.6vw,46px);color:var(--forest);margin-top:30px;line-height:1}
-.signature small{display:block;font:400 14px/1.4 var(--sans);color:var(--muted);margin-top:12px}
-.values{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:46px;border-top:1px solid var(--line)}
-.values div{padding:22px 22px 22px 0;border-bottom:1px solid var(--line)}
-.values div:nth-child(odd){border-right:1px solid var(--line)}
-.values div:nth-child(even){padding-left:22px}
-.values h4{font:400 21px/1.2 var(--serif);color:var(--ink)}
-.values p{font-size:14.5px;margin-top:6px!important;color:var(--ink-soft)}
-
-/* ---------- areas ---------- */
-.areas{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,6vw,120px)}
-.areas-head{position:sticky;top:calc(var(--header) + 60px);align-self:start}
-.areas-head p{margin-top:24px;max-width:440px}
-.area-list{list-style:none;border-top:1px solid var(--line)}
-.area-list li{border-bottom:1px solid var(--line)}
-.area-list a{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:26px;padding:26px 0;transition:padding .6s var(--ease)}
-.area-list .num{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;width:24px}
-.area-list .name{font:300 clamp(36px,3.6vw,68px)/1 var(--serif);color:var(--ink);letter-spacing:-.025em}
-.area-list .what{font-size:13.5px;color:var(--muted);display:block;margin-top:8px;font-family:var(--sans);letter-spacing:0}
-.area-list .dot-circle{width:46px;height:46px;color:var(--ink);transition:background .4s,color .4s,transform .5s var(--ease)}
-.area-list a:hover{padding-left:14px}
-.area-list a:hover .dot-circle{background:var(--forest);color:var(--cream);border-color:var(--forest);transform:rotate(-45deg)}
-
-/* ---------- quote ---------- */
-.quote{background:var(--white)}
-.quote-grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,6vw,120px)}
-.contact-lines{margin-top:40px;display:flex;flex-direction:column;gap:2px;border-top:1px solid var(--line)}
-.contact-lines a,.contact-lines .cl{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);gap:20px}
-.contact-lines small{font-size:13px;color:var(--muted);display:block}
-.contact-lines strong{font:300 clamp(24px,1.8vw,32px)/1.15 var(--serif);color:var(--ink)}
-form{display:grid;grid-template-columns:1fr 1fr;gap:18px 18px}
-.field{display:flex;flex-direction:column;gap:8px}
-.field.full{grid-column:1/-1}
-.field label,.field .lab{font-size:13.5px;color:var(--ink);font-weight:500}
-.field input,.field select,.field textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid transparent;border-radius:14px;padding:15px 18px;outline:none;transition:border-color .3s,background .3s;width:100%}
-.field textarea{min-height:130px;resize:vertical}
-.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--forest);background:#fff}
-.seg{display:flex;gap:8px}
-.seg label{flex:1;position:relative}
-.seg input{position:absolute;opacity:0}
-.seg span{display:flex;justify-content:center;align-items:center;gap:8px;height:52px;border-radius:999px;border:1px solid var(--line);font-size:15px;color:var(--ink);cursor:pointer;transition:all .3s}
-.seg input:checked+span{background:var(--forest);border-color:var(--forest);color:var(--cream)}
-.seg input:focus-visible+span{outline:2px solid var(--leaf);outline-offset:2px}
-.drop{border:1px dashed #BDB9AD;border-radius:14px;padding:26px;text-align:center;font-size:14px;color:var(--muted);cursor:pointer;transition:border-color .3s,background .3s}
-.drop:hover,.drop.over{border-color:var(--forest);background:var(--bg)}
-.drop b{color:var(--ink);font-weight:500}
-.files{font-size:13px;color:var(--ink);margin-top:8px}
-.form-foot{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:8px}
-.form-foot p{font-size:13px;color:var(--muted);max-width:360px}
-.form-msg{grid-column:1/-1;display:none;padding:18px 22px;border-radius:14px;background:#E6EFE4;color:var(--forest);font-size:15px}
-.form-msg.show{display:block}
-
-/* ---------- final CTA + footer ---------- */
-.cta-band{position:relative;overflow:hidden;color:var(--cream);background:var(--forest)}
-.cta-band .slot{position:absolute;inset:0}
-.cta-band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,41,31,.92) 0%,rgba(23,41,31,.55) 60%,rgba(23,41,31,.35) 100%);pointer-events:none}
-.cta-inner{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);padding-block:clamp(100px,10vw,180px);pointer-events:none}
-.cta-inner *{pointer-events:auto}
-.cta-inner h2{color:var(--cream);font-size:clamp(48px,5vw,96px);line-height:1}
-.cta-inner p{max-width:440px;color:rgba(242,241,237,.88)}
-.cta-inner .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
-footer{background:var(--forest-deep);color:rgba(242,241,237,.9);--house:var(--cream);--word:var(--cream);--sub:rgba(242,241,237,.7)}
-.f-top{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:var(--gap);padding-block:90px 70px}
-.f-top h5{font-size:15px;font-weight:400;color:rgba(242,241,237,.5);margin-bottom:22px}
-.f-top ul{list-style:none;display:flex;flex-direction:column;gap:10px;font-size:15.5px}
-.f-top a:hover{color:#fff}
-.f-brand p{font-size:14.5px;color:rgba(242,241,237,.6);max-width:300px;margin-top:22px}
-.f-brand .brand svg{width:56px;height:50px}
-.f-brand .brand-name{font-size:22px}
-.f-social{display:flex;gap:10px;margin-top:26px}
-.f-social a{width:44px;height:44px;border-radius:50%;border:1px dotted rgba(242,241,237,.5);display:grid;place-items:center}
-.f-social svg{width:17px;height:17px}
-.f-bottom{border-top:1px solid rgba(242,241,237,.12);padding-block:26px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:rgba(242,241,237,.5)}
-
-/* mobile sticky bar */
-.mbar{display:none}
-
-/* ---------- responsive ---------- */
-@media (max-width:1180px){
-  .nav{display:none}.menu-btn{display:grid}
-  .hdr{grid-template-columns:auto 1fr auto}
-  .hdr .brand{grid-column:1;grid-row:1}
-  .hdr-left{grid-column:3;grid-row:1}
-  .hdr-right{grid-column:2;grid-row:1;padding-right:12px}
-  .trust{grid-template-columns:repeat(3,1fr)}
-  .trust div:nth-child(4){border-left:0}
-  .trust div:nth-child(n+4){border-top:1px solid var(--line)}
-}
-@media (max-width:900px){
-  :root{--header:72px}
-  body{font-size:16px;padding-bottom:74px}
-  .call-link span,.hdr .btn-quote{display:none}
-  .brand svg{width:38px;height:34px}.brand-name{font-size:16px}.brand-sub{font-size:7.4px}
-  .hero-inner{flex-direction:column;align-items:flex-start}
-  .scroll-cue{display:none}
-  .intro,.rev,.owner,.areas,.quote-grid,.cta-inner{grid-template-columns:1fr}
-  .intro-text{padding-left:0}
-  .stack{height:120vw;margin-top:40px}
-  .svc-grid,.tn-grid{grid-template-columns:1fr}
-  .tn-item.feature{grid-column:auto;grid-row:auto;display:block}
-  
-  
-  .rev{min-height:0}.rev-panel{min-height:640px}
-  .rev .slot{min-height:0;aspect-ratio:4/3;height:auto;width:100%}
-  .hero-inner{bottom:96px}
-  .hero{min-height:600px}
-  .areas-head{position:static}
-  .values{grid-template-columns:1fr}.values div:nth-child(odd){border-right:0}.values div:nth-child(even){padding-left:0}
-  form{grid-template-columns:1fr}
-  .f-top{grid-template-columns:1fr 1fr}
-  .f-brand{grid-column:1/-1}
-  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(242,241,237,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
-  .mbar a{height:50px;border-radius:999px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:15px;font-weight:500}
-  .mbar .c{border:1px solid var(--ink);color:var(--ink)}
-  .mbar .q{background:var(--forest);color:var(--cream)}
-  .mbar svg{width:17px}
-}
-@media (max-width:560px){
-  .trust{grid-template-columns:1fr 1fr}
-  .trust div{border-left:1px solid var(--line)!important;border-top:1px solid var(--line)}
-  .trust div:nth-child(odd){border-left:0!important}
-  .trust div:nth-child(-n+2){border-top:0}
-  .rev-nav .btn{margin-left:0;width:100%;justify-content:center;margin-top:10px}
-  .rev-nav{flex-wrap:wrap}
-}
-/* ---------- Value Skip Bin Hire additions (same system as above) ---------- */
-:root{--amber:#F2A900;--amber-d:#C98A00}
-.hdr .brand svg{--house:var(--amber)}
-.hdr.solid .brand svg{--house:var(--forest)}
-footer .brand svg{--house:var(--amber)}
-.hero-art{position:absolute;inset:0;background:linear-gradient(180deg,#14251B 0%,#1F3B2D 52%,#2D4B3A 100%);overflow:hidden}
-.hero-art .glow{position:absolute;right:-8%;bottom:-18%;width:70vw;height:70vw;max-width:1100px;max-height:1100px;border-radius:50%;background:radial-gradient(circle,rgba(242,169,0,.28),rgba(242,169,0,0) 62%);animation:glowP 7s ease-in-out infinite alternate}
-@keyframes glowP{to{transform:scale(1.12);opacity:.8}}
-.hero-art .grid{position:absolute;inset:0;background-image:linear-gradient(rgba(242,241,237,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(242,241,237,.045) 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(180deg,transparent,#000 40%,transparent 95%);-webkit-mask-image:linear-gradient(180deg,transparent,#000 40%,transparent 95%)}
-.hero-art .ground{position:absolute;left:0;right:0;bottom:0;height:20%;background:linear-gradient(180deg,rgba(15,24,18,0),rgba(15,24,18,.65))}
-.bin-wrap{position:absolute;right:clamp(10px,5vw,110px);top:50%;width:clamp(300px,46vw,820px);transform:translateY(-58%)}
-.bin-par{will-change:transform;animation:binIn 1.8s var(--ease) both}
-.bin-par svg{width:100%;height:auto;display:block;filter:drop-shadow(0 40px 50px rgba(0,0,0,.4));animation:float 6s ease-in-out infinite}
-@keyframes binIn{from{opacity:0;transform:translateY(60px) rotate(-3deg)}to{opacity:1;transform:none}}
-@keyframes float{50%{transform:translateY(-14px) rotate(.6deg)}}
-.hero::before{background:linear-gradient(0deg,rgba(14,22,17,.82) 0%,rgba(14,22,17,.35) 38%,rgba(14,22,17,0) 66%),linear-gradient(90deg,rgba(14,22,17,.55) 0%,rgba(14,22,17,0) 60%)}
-.hero h1 em{color:var(--amber)}
-.rating-chip::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 4px rgba(242,169,0,.25)}
-.hero-inner{z-index:3}
-.script{color:var(--forest-2)}
-.h2 em,.h2-md em,.cta-inner h2 em,.hero h1 em{font-style:italic}
-.svc-grid.four{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(34px,3vw,50px) var(--gap)}
-.svc-grid.four>.size-item{width:calc((100% - 3*var(--gap))/4)}
-.size-item.hide{display:none}
-.size-media{position:relative;aspect-ratio:4/5;overflow:hidden;color:var(--cream);background:linear-gradient(160deg,#2D4B3A,#17291F);isolation:isolate;transition:transform .8s var(--ease)}
-.size-media .bg{position:absolute;inset:0;background:radial-gradient(circle at 70% 85%,rgba(242,169,0,.22),transparent 55%),repeating-linear-gradient(135deg,rgba(242,241,237,.04) 0 1px,transparent 1px 16px)}
-.size-media .binw{position:absolute;left:8%;right:8%;bottom:30%;display:flex;align-items:flex-end;justify-content:center;transition:transform .9s var(--ease)}
-.size-media .binw svg{width:100%;height:auto;filter:drop-shadow(0 18px 20px rgba(0,0,0,.35))}
-.size-media:hover .binw{transform:translateY(-8px) scale(1.04)}
-.size-media::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(14,22,17,.88) 0%,rgba(14,22,17,.3) 40%,rgba(14,22,17,0) 62%);pointer-events:none;z-index:1}
-.size-media .svc-badge{background:var(--amber);color:#1b1500;font-weight:600}
-.size-num{position:absolute;z-index:2;top:16px;right:18px;font:300 clamp(44px,3.6vw,64px)/1 var(--serif);color:rgba(242,241,237,.9);letter-spacing:-.03em}
-.size-num sup{font-size:.42em;vertical-align:top;margin-left:2px}
-.size-media .svc-over{padding-bottom:26px}
-.size-media .svc-over h3{font-size:clamp(26px,1.9vw,34px)}
-.size-media .svc-over .season{margin-bottom:6px;opacity:.85}
-.size-item{display:flex;flex-direction:column}
-.size-item .svc-body{padding-top:20px}
-.size-item .svc-body p{font-size:15.5px}
-.size-item:hover .size-media{transform:translateY(-4px)}
-.note{max-width:640px;margin:clamp(40px,4vw,64px) auto 0;text-align:center;font-size:14.5px;color:var(--muted)}
-.art-panel{position:relative;overflow:hidden;background:linear-gradient(160deg,#2D4B3A,#17291F);display:flex;align-items:flex-end;justify-content:center}
-.art-panel::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 80%,rgba(242,169,0,.25),transparent 58%),repeating-linear-gradient(135deg,rgba(242,241,237,.045) 0 1px,transparent 1px 16px)}
-.art-panel svg.scene{position:relative;width:88%;height:auto;margin-bottom:12%;filter:drop-shadow(0 26px 30px rgba(0,0,0,.35))}
-.art-panel::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12%;background:rgba(10,18,13,.55)}
-.art-panel.lineup{min-height:420px;height:100%}
-.art-panel.lineup .row{position:relative;display:flex;align-items:flex-end;justify-content:center;gap:2%;width:92%;margin-bottom:12%}
-.art-panel.lineup .row svg{min-width:0;height:auto}
-.waste{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
-.waste-card{padding:clamp(34px,4vw,64px);background:var(--white);border:1px solid var(--line)}
-.waste-card.no{background:var(--forest);color:var(--cream);border-color:var(--forest)}
-.waste-card h3{font-size:clamp(30px,2.6vw,46px);line-height:1.05}
-.waste-card.no h3{color:var(--cream)}
-.waste-card ul{list-style:none;margin-top:30px;border-top:1px solid var(--line)}
-.waste-card.no ul{border-color:rgba(242,241,237,.18)}
-.waste-card li{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line);font-size:16px;color:var(--ink)}
-.waste-card.no li{border-color:rgba(242,241,237,.18);color:var(--cream)}
-.waste-card li svg{width:20px;height:20px;flex:none;margin-top:3px}
-.waste-card.yes li svg{color:var(--leaf)}
-.waste-card.no li svg{color:var(--amber)}
-.waste-card li small{display:block;font-size:13.5px;color:var(--muted);margin-top:2px}
-.waste-card.no li small{color:rgba(242,241,237,.6)}
-.waste-card.no>p{margin-top:24px;font-size:14.5px;color:rgba(242,241,237,.7)}
-.area-list a{cursor:pointer}
-.area-list .name{font-size:clamp(30px,3vw,56px)}
-.rev-slide .step-n{font:300 clamp(80px,9vw,150px)/.9 var(--serif);color:var(--amber);letter-spacing:-.04em;display:block;margin-bottom:22px}
-.rev-slide blockquote{font-size:clamp(28px,2.6vw,46px)}
-.rev-slide p{margin-top:20px;max-width:520px;font-size:17px;color:rgba(242,241,237,.8)}
-.g-mark{letter-spacing:.02em}
-.guides{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)}
-.guide{padding:clamp(28px,2.6vw,44px);background:var(--raised);display:flex;flex-direction:column;gap:14px;transition:background .5s var(--ease),transform .6s var(--ease)}
-.guide:hover{background:#E1DFD6;transform:translateY(-4px)}
-.guide .tag{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--forest-2)}
-.guide h3{font-size:clamp(26px,2vw,34px);line-height:1.1}
-.guide ul{list-style:none;display:flex;flex-direction:column;gap:10px;margin-top:6px}
-.guide li{font-size:15.5px;padding-left:22px;position:relative}
-.guide li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:1.5px;background:var(--amber-d)}
-.faq-list{border-top:1px solid var(--line)}
-.faq{border-bottom:1px solid var(--line)}
-.faq button{display:flex;width:100%;text-align:left;justify-content:space-between;align-items:center;gap:24px;padding:26px 0;font:300 clamp(22px,1.9vw,32px)/1.2 var(--serif);color:var(--ink);letter-spacing:-.015em}
-.faq .pm{position:relative;width:40px;height:40px;border-radius:50%;border:1px dotted currentColor;flex:none;transition:background .4s,color .4s,transform .5s var(--ease)}
-.faq .pm::before,.faq .pm::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:currentColor;margin:-.75px 0 0 -6px;transition:transform .5s var(--ease)}
-.faq .pm::after{transform:rotate(90deg)}
-.faq.open .pm{background:var(--forest);color:var(--cream);border-color:var(--forest)}
-.faq.open .pm::after{transform:rotate(0)}
-.faq .ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--ease)}
-.faq.open .ans{grid-template-rows:1fr}
-.faq .ans>div{overflow:hidden}
-.faq .ans p{padding:0 64px 28px 0;max-width:640px}
-.contact-lines .cl{display:flex;justify-content:flex-start;text-align:left;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);gap:20px}
-.field select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23283032' stroke-width='1.5'%3E%3Cpath d='M1 1.5 6 6.5l5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 18px center;padding-right:44px}
-.field input.err,.field select.err{border-color:#B3261E}
-.cta-band{background:linear-gradient(120deg,#17291F,#2D4B3A 70%,#3a5a45)}
-.cta-band::after{background:radial-gradient(circle at 85% 90%,rgba(242,169,0,.22),transparent 50%);}
-.cta-art{position:absolute;right:-4%;bottom:-8%;width:min(52vw,780px);opacity:.1;pointer-events:none}
-.cta-art svg{width:100%;height:auto}
-.cta-inner h2 em{color:var(--amber)}
-.credit{border-top:1px solid rgba(242,241,237,.1);padding:22px 0 30px;display:flex;justify-content:center}
-.credit a{display:inline-flex;align-items:center;gap:12px;font-size:13px;color:rgba(242,241,237,.6);transition:color .3s}
-.credit a:hover{color:#fff}.credit img{width:40px;height:40px;object-fit:contain}.credit strong{font-weight:600;color:var(--cream)}
-.mbar .q{background:var(--forest)}
-.slot{cursor:default}
-.lede{max-width:560px}
-@media (max-width:1180px){.svc-grid.four>.size-item{width:calc((100% - var(--gap))/2)}.guides{grid-template-columns:1fr}}
-@media (max-width:900px){
-  .bin-wrap{top:15%;right:0;left:0;margin:auto;width:min(78vw,420px);transform:none}
-  .hero-inner{bottom:96px}
-  .waste{grid-template-columns:1fr}
-  
-  .art-panel.lineup{min-height:0;aspect-ratio:4/3}
-  .faq .ans p{padding-right:0}
-  footer{padding-bottom:70px}
-}
-@media (max-width:560px){.svc-grid.four>.size-item{width:100%}.hero h1{font-size:clamp(48px,14vw,70px)}}
-.stack .s1{z-index:1}.stack .art-panel.s2{z-index:2}
-@media (max-width:900px){.bin-wrap{top:11%;width:min(68vw,360px)}}
-.stack .s1 .slot-label{right:38%}
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .rv{opacity:1;transform:none}.ln>span{transform:none}
-}
+h1,h2,h3,h4{font-weight:400;letter-spacing:-.015em;line-height:1.15;text-wrap:balance}
+:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:6px}
+.wrap{max-width:calc(var(--wrap) + var(--gut)*2);margin:0 auto;padding:0 var(--gut)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media (max-width:900px){:root{--gut:20px;--hdr:70px}}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="vs-mark" viewBox="0 0 220 196">
-      <path d="M33 134 H187 L178 168 H42 Z" fill="#F2A900"/>
-      <g fill="none" stroke="var(--house,#F2A900)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M22 54 H198 L178 170 H42 Z"/>
-        <path d="M10 40 H210"/>
-      </g>
-      <g stroke="var(--house,#F2A900)" stroke-width="5" stroke-linecap="round"><path d="M78 62 L84 164 M110 62 V164 M142 62 L136 164"/></g>
-    </symbol>
-    <symbol id="i-cam" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.3" d="M3 8.5A1.5 1.5 0 0 1 4.5 7h2.6l1.6-2.2h6.6L16.9 7h2.6A1.5 1.5 0 0 1 21 8.5v9A1.5 1.5 0 0 1 19.5 19h-15A1.5 1.5 0 0 1 3 17.5Z"/><circle cx="12" cy="12.8" r="3.6" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-clock" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M8 4.5V8l2.2 1.6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></symbol>
-  </defs>
-</svg>
 
+<a class="sr" href="#main">Skip to content</a>
+
+<!-- TOP BAR -->
+<style>
+.top{background:var(--sky);color:#fff;font-size:13px;height:44px}
+.top .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.top span,.top a{opacity:.96}
+.top .sep{margin:0 12px;opacity:.6}
+.top .r a{display:inline-flex;gap:8px;align-items:center}
+.top .r a:hover{opacity:1;text-decoration:underline}
+@media (max-width:700px){.top{height:auto;padding:8px 0;font-size:12px}.top .r{display:none}.top .wrap{justify-content:center;text-align:center}}
+</style>
+<div class="top">
+  <div class="wrap">
+    <div class="l" id="topLeft"><span>Skip hire for homes, builders and businesses</span><span class="sep">|</span><span>Quotes on request</span></div>
+    <div class="r"><a href="contact.html">Get a quote
+      <svg width="20" height="14" viewBox="0 0 20 14" fill="none" stroke="#fff" stroke-width="1.3"><path d="M1 3h18l-3 9H4z"/><path d="M1 3l1.5-2h15L19 3"/></svg></a></div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<style>
+.hdr{position:sticky;top:0;z-index:60;background:#fff;height:var(--hdr);transition:box-shadow .3s}
+.hdr.stuck{box-shadow:0 1px 0 var(--line),0 8px 24px -16px rgba(10,60,100,.25)}
+.hdr .wrap{height:100%;display:flex;align-items:center;gap:36px}
+.logo{display:block;flex:none}
+.logo img{height:46px;width:auto}
+.nav{display:flex;gap:2px;margin-right:auto}
+.nav>li{list-style:none;position:relative}
+.nav>li>a,.nav>li>button{display:flex;align-items:center;gap:7px;padding:8px 13px;font-size:14.5px;border-radius:8px;white-space:nowrap}
+.nav>li:hover>a,.nav>li:focus-within>a{background:var(--grey)}
+.nav>li>a.cur{background:var(--mist)}
+.nav svg{width:9px;height:6px;transition:transform .25s}
+.nav>li:hover svg,.nav>li:focus-within svg{transform:rotate(180deg)}
+.dd{display:none;position:absolute;top:100%;left:0;min-width:240px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px;box-shadow:0 20px 40px -20px rgba(10,60,100,.35);opacity:0;visibility:hidden;transform:translateY(6px);transition:.22s}
+.nav>li:hover .dd,.nav>li:focus-within .dd{opacity:1;visibility:visible;transform:none}
+.dd a{display:block;padding:10px 12px;border-radius:7px;font-size:14.5px}
+.dd a small{display:block;color:var(--ink3);font-size:12.5px;line-height:1.4}
+.dd a:hover{background:var(--mist)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:46px;padding:0 28px;border-radius:999px;background:var(--pale);color:var(--ink);font-size:15px;border:1px solid var(--pale);transition:background .25s,transform .25s,border-color .25s;white-space:nowrap;cursor:pointer}
+.btn:hover{background:#7fcbfa;transform:translateY(-1px)}
+.btn.alt{background:var(--mist);border-color:#bfe6ff}
+.btn.alt:hover{background:#d2eeff}
+.btn.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.dark:hover{background:#000}
+.btn.sm{height:42px;padding:0 24px}
+.hdr .acts{display:flex;align-items:center;gap:14px}
+.menu-btn{display:inline-flex;align-items:center;gap:12px;font-size:14.5px;padding:8px 0 8px 10px}
+.menu-btn i{display:block;width:22px;height:2px;background:var(--ink);position:relative;box-shadow:0 -7px 0 var(--ink),0 7px 0 var(--ink)}
+@media (max-width:1180px){.nav{display:none}.hdr .wrap{justify-content:space-between}}
+@media (max-width:900px){.logo img{height:38px}.hdr .acts .btn{display:none}}
+</style>
 <header class="hdr" id="hdr">
-  <nav class="nav hdr-left" aria-label="Main">
-    <a href="#sizes">Skip Sizes</a>
-    <a href="#waste">Waste Types</a>
-    <a href="#equipment">Equipment</a>
-    <a href="#process">How It Works</a>
-    <a href="#faq">FAQ</a>
-  </nav>
-  <button class="menu-btn hdr-left" id="menuBtn" aria-label="Open menu"><span></span></button>
-  <a href="#top" class="brand" aria-label="Value Skip Bin Hire home">
-    <svg><use href="#vs-mark"/></svg>
-    <span class="brand-text"><span class="brand-name">VALUE</span><span class="brand-sub">SKIP BIN HIRE</span></span>
-  </a>
-  <div class="hdr-right">
-    <a class="btn btn-sm btn-quote" href="#quoteForm">Get a Free Quote</a>
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Value Skip Bin home"><img src="img/logo.png" alt="Value Skip Bin" width="1029" height="238"></a>
+    <ul class="nav" aria-label="Main">
+      <li><a href="about.html">About</a></li><li><a href="skip-sizes.html">Skip Sizes</a></li><li><a href="what-goes-in.html">What Goes In</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="acts">
+      <a class="btn sm" href="contact.html">Book a skip</a>
+      <a class="btn sm alt" href="skip-sizes.html">Find my size</a>
+      <button class="menu-btn" id="menuOpen" aria-expanded="false" aria-controls="drawer">Menu <i></i></button>
+    </div>
   </div>
 </header>
 
-<div class="mobile-nav" id="mobileNav">
-  <button class="close" id="menuClose">Close</button>
-  <a href="#sizes">Skip Sizes</a><a href="#waste">Waste Types</a><a href="#equipment">Equipment</a><a href="#process">How It Works</a><a href="#faq">FAQ</a><a href="#quoteForm">Free Quote</a>
+<!-- MENU DRAWER -->
+<style>
+.drawer{position:fixed;inset:0;z-index:100;visibility:hidden;pointer-events:none}
+.drawer .scrim{position:absolute;inset:0;background:rgba(10,40,70,.45);opacity:0;transition:opacity .35s}
+.drawer .panel{position:absolute;top:0;right:0;bottom:0;width:min(520px,100%);background:var(--sky2);color:#fff;padding:28px 40px 40px;transform:translateX(100%);transition:transform .5s cubic-bezier(.2,.8,.2,1);overflow:auto;display:flex;flex-direction:column}
+.drawer.open{visibility:visible;pointer-events:auto}
+.drawer.open .scrim{opacity:1}.drawer.open .panel{transform:none}
+.drawer .hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:34px}
+.drawer .hd img{height:36px;width:auto}
+.drawer .x{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.55);position:relative}
+.drawer .x::before,.drawer .x::after{content:"";position:absolute;left:12px;top:21px;width:18px;height:1.5px;background:#fff;transform:rotate(45deg)}
+.drawer .x::after{transform:rotate(-45deg)}
+.drawer nav a{display:flex;justify-content:space-between;align-items:center;font-size:30px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.25);letter-spacing:-.01em}
+.drawer nav a span{font-size:14px;opacity:.8}
+.drawer nav a:hover{padding-left:8px;transition:padding .25s}
+.drawer .ft{margin-top:auto;padding-top:30px;display:flex;gap:12px;flex-wrap:wrap}
+.drawer .btn.alt{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.drawer .btn.alt:hover{background:rgba(255,255,255,.14)}
+.drawer .mark{position:absolute;right:-90px;bottom:-30px;width:520px;opacity:.07;pointer-events:none}
+</style>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="scrim" id="drawerScrim"></div>
+  <aside class="panel" role="dialog" aria-label="Site menu">
+    <div class="hd"><img src="img/logo-white.png" alt="Value Skip Bin"><button class="x" id="menuClose" aria-label="Close menu"></button></div>
+    <nav>
+      <a href="index.html">Home <span>01</span></a>
+      <a href="about.html">About <span>02</span></a>
+      <a href="skip-sizes.html">Skip sizes <span>03</span></a>
+      <a href="what-goes-in.html">What goes in <span>04</span></a>
+      <a href="faq.html">FAQ <span>05</span></a>
+      <a href="contact.html">Contact <span>06</span></a>
+    </nav>
+    <div class="ft"><a class="btn" href="contact.html">Book a skip</a><a class="btn alt" href="skip-sizes.html">See sizes</a></div>
+    <img class="mark" src="img/mark-white.png" alt="">
+  </aside>
 </div>
 
-<main id="top">
-<!-- HERO -->
-<section class="hero" aria-label="Introduction">
-  <div class="hero-art" id="heroArt" aria-hidden="true">
-    <div class="glow"></div><div class="grid"></div>
-    <div class="bin-wrap"><div class="bin-par" id="heroBin"></div></div>
-    <div class="ground"></div>
-  </div>
-  <div class="hero-inner">
-    <div>
-      <span class="rating-chip">Skip bins · 2m³ to 12m³</span>
-      <h1 id="heroTitle"><span class="ln"><span>Skip bins,</span></span><span class="ln"><span>made <em>simple.</em></span></span></h1>
-      <p class="hero-sub rv d3">Value Skip Bin Hire gets the right-size bin to your home, renovation or building site, with clear quotes and waste sorted responsibly.</p>
-      <div class="hero-ctas rv d4">
-        <a class="btn btn-cream" href="#quoteForm">Get a Free Quote <span class="dot-circle"><svg><use href="#i-arrow"/></svg></span></a>
-        <a class="btn btn-line-light" href="#sizes">See skip sizes</a>
-      </div>
-    </div>
-    <a class="scroll-cue rv d5" href="#sizes"><span class="ring"><svg viewBox="0 0 16 16"><path d="M8 2v11M4 9l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></span>Scroll to discover</a>
-  </div>
-</section>
+<main id="main">
+<span id="top"></span>
 
-<!-- SIZES -->
-<section class="section wrap" id="sizes">
-  <div class="sec-head">
-    <span class="script rv">Skip sizes</span>
-    <h2 class="h2 rv d1">Pick the <em>right</em> bin</h2>
-    <p class="lede rv d2">From a compact 2m³ bin for a garage tidy-up to 12m³ for building sites. Not sure which one? Tell us the job and we'll size it for you.</p>
-  </div>
-  <div class="filters rv" id="filters"></div>
-  <div class="svc-grid four" id="sizeGrid"></div>
-  <p class="note rv">Heavy materials such as concrete, bricks and soil are usually loaded into smaller bins because of weight limits. Ask us and we'll recommend the right size.</p>
-</section>
-
-<!-- INTRO -->
-<section class="section wrap" id="intro" style="padding-top:0">
-  <div class="intro">
-    <div class="intro-text">
-      <span class="script rv">Straightforward hire</span>
-      <p class="statement rv d1">Whether it's a spring clean, a kitchen renovation or a full building site, we match you with the right bin, deliver it where you need it, and take care of the rest.</p>
-      <a class="btn btn-line rv d2" href="#process">See how it works <span class="dot-circle"><svg><use href="#i-arrow"/></svg></span></a>
-    </div>
-    <div class="stack">
-      <div class="art-panel s2 rv d2" id="artA"></div>
-      <div class="slot s1 rv"><div class="slot-label"><svg><use href="#i-cam"/></svg><b>Photo: skip bin on site</b>Add a real delivery photo here</div></div>
-      <div class="seal rv d3">
-        <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text font-family="Inter Tight" font-size="12.5" letter-spacing="4.2" fill="rgba(242,241,237,.8)"><textPath href="#circ">HOME · BUSINESS · BUILDING SITE ·</textPath></text></svg>
-        <div><small>Skip</small><strong>Bins</strong></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- TRUST -->
-<section class="wrap" aria-label="Why choose us">
-  <div class="trust">
-    <div class="rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 8h16l-2 11H6Z"/><path d="M3 5h18"/></svg><span>Seven sizes, 2m³ to 12m³</span></div>
-    <div class="rv d1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 11 12 4l9 7v9H3Z"/><path d="M9.5 20v-5h5v5"/></svg><span>Homes, businesses &amp; building sites</span></div>
-    <div class="rv d2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5.5l3 2"/></svg><span>Simple, fast booking</span></div>
-    <div class="rv d3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="4"/></svg><span>Clear, upfront quotes</span></div>
-    <div class="rv d4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M7 7a7 7 0 0 1 11 2M17 17a7 7 0 0 1-11-2"/><path d="M18 5v4h-4M6 19v-4h4"/></svg><span>Waste sorted and recycled responsibly</span></div>
-    <div class="rv d5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 18h13l3-6h-5l-2-5H7l-1 5H3Z"/><circle cx="7" cy="18" r="1.6"/><circle cx="15" cy="18" r="1.6"/></svg><span>Add machinery to your hire</span></div>
-  </div>
-</section>
-
-<!-- WASTE -->
-<section class="section wrap" id="waste">
-  <div class="sec-head">
-    <span class="script rv">Waste types</span>
-    <h2 class="h2 rv d1">What can go <em>in the bin?</em></h2>
-    <p class="lede rv d2">Most household, garden and building waste is fine. A few things can't go in any skip. Check below, or ask us if you're unsure.</p>
-  </div>
-  <div class="waste">
-    <div class="waste-card yes rv">
-      <h3>Accepted <em>waste</em></h3>
-      <ul id="okList"></ul>
-    </div>
-    <div class="waste-card no rv d2">
-      <h3>Not <em>accepted</em></h3>
-      <ul id="noList"></ul>
-      <p>If you're not sure about something, ask before you load it.</p>
-    </div>
-  </div>
-</section>
-
-<!-- EQUIPMENT -->
-<section class="section wrap" id="equipment" style="padding-top:0">
-  <div class="areas">
-    <div class="areas-head">
-      <span class="script rv">Equipment hire</span>
-      <h2 class="h2-md rv d1">Add <em>machinery</em> to your hire</h2>
-      <p class="rv d2">Bundle a bin with the right equipment for excavation, landscaping and big clear-outs. Delivered and collected together to save you time.</p>
-      <a class="btn btn-solid rv d3" style="margin-top:34px" href="#quoteForm" data-need="Equipment hire">Ask about equipment <span class="dot-circle"><svg><use href="#i-arrow"/></svg></span></a>
-    </div>
-    <ul class="area-list" id="equipList"></ul>
-  </div>
-</section>
-
-<!-- PROCESS -->
-<section class="wrap" id="process">
-  <div class="sec-head">
-    <span class="script rv">How it works</span>
-    <h2 class="h2 rv d1">Book it, fill it, <em>done</em></h2>
-  </div>
-  <div class="rev">
-    <div class="rev-panel rv">
-      <div class="rev-top"><span class="g-mark">Simple process</span><span>Four easy steps</span></div>
-      <div class="rev-slides" id="revSlides"></div>
-      <div class="rev-nav">
-        <button id="revPrev" aria-label="Previous step"><svg viewBox="0 0 16 16" style="transform:scaleX(-1)"><use href="#i-arrow"/></svg></button>
-        <button id="revNext" aria-label="Next step"><svg viewBox="0 0 16 16"><use href="#i-arrow"/></svg></button>
-        <span class="rev-count" id="revCount">01 / 04</span>
-        <a class="btn btn-line-light btn-sm" href="#quoteForm">Get a free quote <span class="dot-circle" style="width:26px;height:26px"><svg><use href="#i-arrow"/></svg></span></a>
-      </div>
-    </div>
-    <div class="art-panel lineup rv d2" id="artB"></div>
+<style>
+.pghead{padding:0 var(--gut);max-width:calc(var(--wrap) + var(--gut)*2);margin:0 auto}
+.pghead .b{position:relative;border-radius:8px;overflow:hidden;background:linear-gradient(100deg,#0a6aa8 0%,#1b82c6 50%,#44A5DF 100%);color:#fff;padding:64px clamp(24px,8%,150px) 60px;min-height:250px;display:flex;flex-direction:column;justify-content:flex-end}
+.pghead .mk{position:absolute;right:-30px;bottom:-40px;width:430px;opacity:.12;pointer-events:none}
+.crumb{font-size:13.5px;opacity:.9;margin-bottom:16px;position:relative}
+.crumb a{text-decoration:underline;text-underline-offset:3px}
+.pghead h1{font-size:clamp(34px,4.4vw,54px);letter-spacing:-.025em;margin-bottom:12px;position:relative}
+.pghead p{max-width:520px;font-size:17px;opacity:.95;position:relative}
+@media (max-width:700px){.pghead .b{padding:44px 24px 36px;min-height:210px}.pghead .mk{width:300px}}
+</style>
+<div class="page" data-page="home" data-title="Home">
+<!-- HERO SLIDER -->
+<style>
+.hero{padding:0 var(--gut) 0;max-width:calc(var(--wrap) + var(--gut)*2);margin:0 auto}
+.banner{position:relative;border-radius:8px;overflow:hidden;height:min(560px,64vh);min-height:470px;background:linear-gradient(100deg,#0a6aa8 0%,#1b82c6 45%,#44A5DF 100%);color:#fff;isolation:isolate}
+.slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity 1s ease,visibility 1s;z-index:0}
+.slide.on{opacity:1;visibility:visible;z-index:1}
+.slide .ph{position:absolute;top:0;right:0;bottom:0;width:62%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 38%);mask-image:linear-gradient(90deg,transparent 0,#000 38%)}
+.slide .ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 7s ease-out}
+.slide.on .ph img{transform:scale(1)}
+.slide .txt{position:absolute;left:clamp(24px,8%,150px);bottom:clamp(40px,12%,74px);max-width:560px;z-index:2}
+.slide h1,.slide h2{font-size:clamp(34px,4.6vw,56px);letter-spacing:-.025em;margin-bottom:14px;font-weight:400}
+.slide p{font-size:clamp(15px,1.5vw,18px);max-width:460px;margin-bottom:26px;opacity:.95;line-height:1.55}
+.slide .txt>*{opacity:0;transform:translateY(14px);transition:opacity .7s,transform .7s}
+.slide.on .txt>*{opacity:1;transform:none}
+.slide.on .txt>*:nth-child(2){transition-delay:.12s}.slide.on .txt>*:nth-child(3){transition-delay:.24s}
+.dashes{position:absolute;right:28px;bottom:26px;display:flex;gap:8px;z-index:5}
+.dashes button{width:34px;height:18px;position:relative}
+.dashes button::after{content:"";position:absolute;left:0;right:0;top:8px;height:2px;background:rgba(255,255,255,.5);transition:background .3s}
+.dashes button.on::after{background:#fff;height:3px;top:7.5px}
+.dashes button:hover::after{background:#fff}
+.arrows{position:absolute;right:28px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:8px;z-index:5}
+@media (max-width:900px){
+ .banner{min-height:540px;height:auto;aspect-ratio:auto;height:68svh}
+ .slide .ph{width:100%;-webkit-mask-image:none;mask-image:none}
+ .slide::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,70,120,.15) 0%,rgba(6,70,120,.55) 45%,rgba(6,60,105,.94) 100%)}
+ .slide .txt{left:22px;right:22px;bottom:56px;z-index:3}
+ .dashes{right:auto;left:22px;bottom:22px}
+}
+</style>
+<section class="hero" aria-roledescription="carousel" aria-label="Featured">
+  <div class="banner" id="banner">
+    <article class="slide on" aria-label="1 of 3">
+      <div class="ph"><img src="img/truck.jpg" alt="Skip lorry lifting a blue skip on a residential street" style="object-position:50% 38%"></div>
+      <div class="txt"><h1>Skip hire, made simple</h1><p>Choose your size, tell us what's going in, and we deliver and collect. Skips for homes, builders and businesses.</p><a class="btn" href="contact.html#quote">Book a skip</a></div>
+    </article>
+    <article class="slide" aria-label="2 of 3">
+      <div class="ph"><img src="img/yellow-skips.jpg" alt="Two yellow skips with lids open" style="object-position:40% 50%"></div>
+      <div class="txt"><h2>The right size for every job</h2><p>From a bathroom refit to a full site clear-out, there is a skip to suit. Not sure? Use the size picker.</p><a class="btn" href="skip-sizes.html#picker">Find my size</a></div>
+    </article>
+    <article class="slide" aria-label="3 of 3">
+      <div class="ph"><img src="img/green-skip.jpg" alt="Green skip filled with household clearance" style="object-position:50% 60%"></div>
+      <div class="txt"><h2>Home clear-outs, sorted</h2><p>Garden, garage, loft or kitchen. Fill the skip, and we take it away.</p><a class="btn" href="skip-sizes.html">See skip sizes</a></div>
+    </article>
+    <div class="dashes" id="dashes" role="tablist" aria-label="Choose slide"><button class="on" aria-label="Slide 1"></button><button aria-label="Slide 2"></button><button aria-label="Slide 3"></button></div>
   </div>
 </section>
 
 <!-- ABOUT -->
-<section class="section wrap" id="about">
-  <div class="owner">
-    <figure class="owner-photo rv">
-      <div class="slot"><div class="slot-label"><svg><use href="#i-cam"/></svg><b>Photo: your team or truck</b>Add a real photo here</div></div>
-      <figcaption>Value Skip Bin Hire</figcaption>
-    </figure>
-    <div class="owner-text">
-      <span class="script rv">Why Value</span>
-      <h2 class="h2 rv d1">Less hassle, <em>more</em> space</h2>
-      <p class="big rv d2">We make waste removal the easy part of your project, with the right bin, a clear quote and a responsible finish.</p>
-      <p class="rv d2">From a weekend clear-out to a full construction job, we match you with the bin that fits, so you don't pay for space you don't need or end up with a second hire.</p>
-      <div class="values rv d3">
-        <div><h4>Right-size advice</h4><p>Tell us the job and we'll recommend the size that fits.</p></div>
-        <div><h4>Clear quotes</h4><p>Know what you'll pay before you book.</p></div>
-        <div><h4>Responsible disposal</h4><p>Waste is sorted so more of it gets recycled.</p></div>
-        <div><h4>Machinery add-ons</h4><p>Excavators, loaders and more, bundled with your bin.</p></div>
-      </div>
+<style>
+.sec{padding:96px 0}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--ink2)}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--sky)}
+.about .grid{display:grid;grid-template-columns:5fr 7fr;gap:80px;align-items:start}
+.about .big{margin-top:40px;padding:0;position:relative}
+.about .big img{width:100%;max-width:420px;height:auto}
+.about h2{font-size:clamp(28px,3vw,38px);margin-bottom:70px}
+.about .cols{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.about .cols p{color:#2a2f33;line-height:1.7}
+.about .btn{margin-top:42px;height:50px}
+.about .chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
+.chip{font-size:13.5px;padding:7px 15px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink2)}
+@media (max-width:1000px){.about .grid{grid-template-columns:1fr;gap:28px}.about h2{margin-bottom:28px}.about .big{margin-top:20px}.about .big img{max-width:300px}.sec{padding:68px 0}}
+@media (max-width:700px){.about .cols{grid-template-columns:1fr;gap:18px}}
+</style>
+<section class="sec about" id="about-intro"><div class="wrap grid">
+  <div class="rv"><div class="eyebrow">About us</div><div class="big"><img src="img/mark-light.png" alt="" width="483" height="201"></div></div>
+  <div class="rv d1">
+    <h2>Reliable skip hire at a fair price</h2>
+    <div class="cols">
+      <p>Value Skip Bin supplies skips for house clear-outs, garden waste, renovations and building sites. Tell us the job and we help you pick a size that makes sense, so you are not paying for space you do not need.</p>
+      <p>We keep it straightforward: one simple booking, a skip delivered to your door, and collection when you are done. What can be recycled is sorted out, which keeps as much as possible out of landfill.</p>
     </div>
+    <a class="btn" href="about.html">More about us</a>
+    
   </div>
-</section>
+</div></section>
 
-<!-- GUIDES -->
-<section class="section wrap" id="guides" style="padding-top:0">
-  <div class="sec-head">
-    <span class="script rv">Quick guides</span>
-    <h2 class="h2 rv d1">Tips before <em>you book</em></h2>
-  </div>
-  <div class="guides" id="guideGrid"></div>
-</section>
-
-<!-- FAQ -->
-<section class="section wrap" id="faq" style="padding-top:0">
-  <div class="areas">
-    <div class="areas-head">
-      <span class="script rv">FAQ</span>
-      <h2 class="h2-md rv d1">Common <em>questions</em></h2>
-      <p class="rv d2">Everything you need to know before booking. Still unsure? Send us a quote request and we'll help.</p>
-      <a class="btn btn-solid rv d3" style="margin-top:34px" href="#quoteForm">Ask us a question <span class="dot-circle"><svg><use href="#i-arrow"/></svg></span></a>
-    </div>
-    <div class="faq-list" id="faqList"></div>
-  </div>
-</section>
-
-<!-- QUOTE -->
-<section class="section wrap quote" id="quote">
-  <div class="quote-grid">
-    <div>
-      <span class="script rv">Free quote</span>
-      <h2 class="h2-md rv d1">Tell us about <em>your job</em></h2>
-      <p class="rv d2" style="margin-top:24px;max-width:440px">Pick a bin size and tell us what you're clearing. We'll come back with a clear quote.</p>
-      <div class="contact-lines rv d3">
-        <div class="cl"><span><small>Step 1</small><strong>Send your details</strong></span></div>
-        <div class="cl"><span><small>Step 2</small><strong>We confirm size &amp; price</strong></span></div>
-        <div class="cl"><span><small>Step 3</small><strong>Bin delivered, job done</strong></span></div>
-      </div>
-    </div>
-    <form id="quoteForm" class="rv d2" novalidate>
-      <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
-      <div class="field"><label for="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
-      <div class="field full"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-      <div class="field full"><label for="f-addr">Delivery address</label><input id="f-addr" name="address" autocomplete="street-address" placeholder="Street, suburb"></div>
-      <div class="field full"><span class="lab">Project type</span>
-        <div class="seg">
-          <label><input type="radio" name="type" value="Home" checked><span>Home</span></label>
-          <label><input type="radio" name="type" value="Business"><span>Business</span></label>
-          <label><input type="radio" name="type" value="Building site"><span>Building site</span></label>
-        </div>
-      </div>
-      <div class="field"><label for="f-need">I need</label>
-        <select id="f-need" name="need"><option>Skip bin</option><option>Equipment hire</option><option>Skip bin and equipment</option></select></div>
-      <div class="field"><label for="f-size">Bin size</label>
-        <select id="f-size" name="size"><option value="">Not sure yet</option><option>2m³</option><option>3m³</option><option>4m³</option><option>6m³</option><option>8m³</option><option>9m³</option><option>12m³</option></select></div>
-      <div class="field"><label for="f-waste">Waste type</label>
-        <select id="f-waste" name="waste"><option value="">Choose a type</option><option>General household</option><option>Green waste</option><option>Builders' / mixed</option><option>Concrete / bricks / soil</option><option>Not sure</option></select></div>
-      <div class="field"><label for="f-date">Preferred delivery date</label><input id="f-date" name="date" type="date"></div>
-      <div class="field full"><label for="f-desc">Tell us about the job</label><textarea id="f-desc" name="description" placeholder="e.g. Kitchen renovation, old cabinets and plasterboard, space for the bin on the driveway"></textarea></div>
-      <div class="form-msg" id="formMsg"></div>
-      <div class="form-foot">
-        <p>We'll use these details only to prepare your quote.</p>
-        <button class="btn btn-solid" type="submit" id="f-submit">Send my quote request <span class="dot-circle"><svg><use href="#i-arrow"/></svg></span></button>
-      </div>
-    </form>
-  </div>
-</section>
-
+<!-- SIZES PREVIEW -->
+<section class="sec grey" id="sizes-prev"><div class="wrap">
+  <div class="sh rv"><div><div class="eyebrow">Skip sizes</div><h2>Popular skip sizes</h2></div><a class="btn" href="skip-sizes.html">View all skip sizes</a></div>
+  <div class="sizes" id="sizePrev"></div>
+</div></section>
 <!-- CTA -->
-<section class="cta-band" aria-label="Call to action">
-  <div class="cta-art" aria-hidden="true" id="artC"></div>
-  <div class="wrap cta-inner">
-    <h2 class="rv"><span>Ready when</span><br><span>your <em>clear-out</em> is.</span></h2>
-    <div class="rv d2" style="align-self:end">
-      <p>Tell us what you're clearing and we'll recommend the right bin, with a clear quote and no fuss.</p>
-      <div class="btns">
-        <a class="btn btn-cream" href="#quoteForm">Get a Free Quote <span class="dot-circle"><svg><use href="#i-arrow"/></svg></span></a>
-        <a class="btn btn-line-light" href="#sizes">Skip sizes</a>
-      </div>
-    </div>
-  </div>
-</section>
+<style>
+.cta{background:linear-gradient(100deg,#0a6aa8 0%,#1b82c6 55%,#44A5DF 100%);color:#fff;position:relative;overflow:hidden;padding:84px 0}
+.cta .mk{position:absolute;right:-60px;top:50%;transform:translateY(-50%);width:560px;opacity:.09;pointer-events:none}
+.cta .in{position:relative;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.cta h2{font-size:clamp(28px,3.4vw,42px);max-width:620px}
+.cta .btn.alt{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.cta .btn.alt:hover{background:rgba(255,255,255,.14)}
+.cta .row{display:flex;gap:12px;flex-wrap:wrap}
+</style>
+<section class="cta"><img class="mk" src="img/mark-white.png" alt=""><div class="wrap in"><h2 class="rv">Ready to book a skip? Tell us about your job.</h2><div class="row rv d1"><a class="btn" href="contact.html">Get a quote</a><a class="btn alt" href="skip-sizes.html">Find my size</a></div></div></section>
+</div>
 </main>
 
-<footer>
-  <div class="wrap f-top">
-    <div class="f-brand">
-      <a href="#top" class="brand"><svg><use href="#vs-mark"/></svg><span class="brand-text"><span class="brand-name">VALUE</span><span class="brand-sub">SKIP BIN HIRE</span></span></a>
-      <p>Skip bins from 2m³ to 12m³ for homes, businesses and building sites, with optional machinery hire.</p>
+<!-- FOOTER -->
+<style>
+.foot{background:var(--sky2);color:#fff;position:relative;overflow:hidden;padding:90px 0 0}
+.foot .mk{position:absolute;left:-140px;top:-90px;width:900px;opacity:.09;pointer-events:none}
+.foot .g{display:grid;grid-template-columns:4fr 3fr 3fr 3fr;gap:50px;position:relative}
+.foot .lg{height:46px;width:auto;margin-bottom:28px}
+.foot .about{max-width:330px;font-size:17px;line-height:1.65}
+.foot h4{font-size:24px;margin-bottom:18px}
+.foot ul{list-style:none}
+.foot li a{display:inline-block;padding:3px 0;font-size:15px;opacity:.95;transition:opacity .2s,transform .2s}
+.foot li a:hover{opacity:1;text-decoration:underline;transform:translateX(3px)}
+.foot .bot{margin-top:130px;padding:24px 0 30px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13.5px;color:rgba(20,50,80,.8);position:relative}
+.credit{display:inline-flex;align-items:center;gap:10px;transition:opacity .2s}
+.credit img{width:26px;height:26px;border-radius:50%}
+.credit:hover{opacity:.7}
+@media (max-width:1000px){.foot .g{grid-template-columns:1fr 1fr;gap:40px}.foot .g>div:first-child{grid-column:1/-1}.foot .about{max-width:420px}.foot{padding-top:64px}.foot .bot{margin-top:70px}}
+@media (max-width:520px){.foot .g{grid-template-columns:1fr 1fr}.foot .mk{width:600px}.foot .bot{padding-bottom:96px}}
+</style>
+<footer class="foot">
+  <img class="mk" src="img/mark-white.png" alt="">
+  <div class="wrap">
+    <div class="g">
+      <div><img class="lg" src="img/logo-white.png" alt="Value Skip Bin"><p class="about">Skip hire for homes, builders and businesses. Pick a size, tell us what's going in, and we deliver and collect.</p></div>
+      <div><h4>Skip hire</h4><ul><li><a href="skip-sizes.html">Skip sizes</a></li><li><a href="what-goes-in.html">What goes in</a></li><li><a href="contact.html">Book a skip</a></li></ul></div>
+      <div><h4>About</h4><ul><li><a href="about.html">Who we are</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="contact.html">Get a quote</a></li><li><a href="contact.html">Open an account</a></li></ul></div>
     </div>
-    <div><h5>Skip bins</h5><ul><li><a href="#sizes">Skip sizes</a></li><li><a href="#waste">Waste types</a></li><li><a href="#process">How it works</a></li><li><a href="#guides">Quick guides</a></li></ul></div>
-    <div><h5>Equipment</h5><ul><li><a href="#equipment">Mini excavators</a></li><li><a href="#equipment">Track loader</a></li><li><a href="#equipment">Mini dumper</a></li><li><a href="#equipment">Wheelbarrow &amp; trolley</a></li></ul></div>
-    <div><h5>Help</h5><ul><li><a href="#faq">FAQ</a></li><li><a href="#about">About us</a></li><li><a href="#quoteForm">Request a free quote</a></li></ul></div>
+    <div class="bot"><span>&copy; 2026 Value Skip Bin</span>
+      <a class="credit" href="https://www.instagram.com/buildwithakashhans/" target="_blank" rel="noopener"><img src="img/vainqueur-seal.png" alt="">Crafted by Vainqueur Agency</a></div>
   </div>
-  <div class="wrap"><div class="f-bottom"><span>© 2026 Value Skip Bin Hire. All rights reserved.</span></div></div>
-  <div class="wrap"><div class="credit"><a href="https://www.instagram.com/buildwithakashhans/" target="_blank" rel="noopener" aria-label="Crafted by Vainqueur Agency on Instagram"><img src="img/vainqueur-seal.png" alt="Vainqueur Agency logo" width="40" height="40" loading="lazy"><span>Crafted by <strong>Vainqueur Agency</strong></span></a></div></div>
 </footer>
 
-<nav class="mbar" aria-label="Quick actions">
-  <a class="c" href="#sizes">Skip Sizes</a>
-  <a class="q" href="#quoteForm">Free Quote</a>
-</nav>
+<!-- MOBILE BAR -->
+<style>
+.mbar{display:none}
+@media (max-width:900px){.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line)}.mbar .btn{flex:1;height:46px;padding:0 10px}}
+.rv{transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .rv{opacity:0;transform:translateY(22px)}
+.js .rv.in{opacity:1;transform:none}
+.js .sz.rv.in:hover,.js .wc.rv.in:hover{transform:translateY(-4px)}
+.d1{transition-delay:.1s!important}.d2{transition-delay:.2s!important}.d3{transition-delay:.3s!important}
+</style>
+<div class="mbar"><a class="btn alt" href="skip-sizes.html">Sizes</a><a class="btn" href="contact.html#quote">Get a quote</a></div>
+
 <script>
-/* =================== CONTENT (edit here) =================== */
-// Set your FormSubmit email (or other endpoint) to receive quote requests, e.g. "you@example.com".
-// While empty, the form shows a preview thank-you message and sends nothing.
-const FORM_EMAIL = "";
+document.documentElement.classList.add('js');
+const $=(s,r=document)=>r.querySelector(s)||document.createElement('div'),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+/* ===== editable details: set these and the site updates ===== */
+const CONFIG={phone:"",email:"",address:"",hours:"",formEmail:""};
+const CI=[["Phone",CONFIG.phone],["Email",CONFIG.email],["Address",CONFIG.address],["Hours",CONFIG.hours]].filter(x=>x[1]);
+if(CI.length){const c=$('#cinfo');c.hidden=false;c.innerHTML=CI.map(x=>`<li><b style="min-width:70px;color:var(--ink3)">${x[0]}</b>${x[1]}</li>`).join('');
+ const fc=$$('.foot h4').find(h=>h.textContent==='Contact').nextElementSibling;fc.insertAdjacentHTML('beforeend',CI.slice(0,3).map(x=>`<li style="font-size:15px;padding:3px 0">${x[1]}</li>`).join(''));}
+if(CONFIG.phone||CONFIG.email){$('#topLeft').innerHTML=[CONFIG.phone&&'Phone: '+CONFIG.phone,CONFIG.email&&'Email: '+CONFIG.email].filter(Boolean).join('<span class="sep">|</span>');}
 
-const SIZES = [
-  {m:2,  title:"Garage tidy-up", cats:["home"], text:"Compact bin for a small clear-out, a spare room or a few old bits and pieces."},
-  {m:3,  title:"Small clear-out", cats:["home"], text:"A good fit for decluttering the house, bathroom updates and general household waste."},
-  {m:4,  title:"Garden & reno", cats:["home","reno"], text:"Handy for garden tidy-ups, small renovations and fencing or deck removal."},
-  {m:6,  title:"All-rounder", cats:["home","reno"], badge:"Popular pick", text:"Our go-to size for kitchen and bathroom renovations, big clear-outs and landscaping jobs."},
-  {m:8,  title:"Big renovation", cats:["reno","builder"], text:"Room for full renovations, large garden projects and bulky household loads."},
-  {m:9,  title:"Builders' bin", cats:["builder"], text:"Built for mixed building waste on extensions, fit-outs and ongoing site work."},
-  {m:12, title:"Large site", cats:["builder"], text:"The biggest bin we hire, ideal for major renovations, demolition and commercial clear-outs."}
-];
-const FILTERS = [["all","All sizes"],["home","Home"],["reno","Reno & garden"],["builder","Builder"]];
-const WASTE_OK = [
-  ["General household","Furniture, clothing, boxes and everyday clear-outs"],
-  ["Green waste","Branches, lawn clippings, leaves and prunings"],
-  ["Building & renovation","Timber, plasterboard, tiles, cabinets and fittings"],
-  ["Heavy waste","Concrete, bricks, tiles and soil, in smaller bins only"],
-  ["Commercial & office","Shop fit-outs, packaging and office clear-outs"]
-];
-const WASTE_NO = [
-  ["Asbestos","Needs a licensed specialist"],
-  ["Gas bottles & extinguishers","Pressurised items can't go in a skip"],
-  ["Paint, oil & liquids","Any liquid or sludge waste"],
-  ["Chemicals & batteries","Hazardous and toxic materials"],
-  ["Food & organic waste","Kitchen scraps and putrescible waste"]
-];
-const EQUIP = [
-  ["Mini excavator","1 tonne class, for tight access and small digs"],
-  ["Mini excavator","1.7 tonne class, a bit more reach and power"],
-  ["Track loader","Compact tracked loader for moving and levelling"],
-  ["Mini dumper","Shift soil, rubble and materials around site"],
-  ["Wheelbarrow","Simple and handy for loading the bin"],
-  ["Hand trolley & attachments","Hand tools and extras to finish the job"]
-];
-const STEPS = [
-  ["Choose your bin","Pick a size that suits your project, or tell us the job and we'll recommend one."],
-  ["Book it in","Send a quote request with your address, waste type and preferred date."],
-  ["We deliver","Your bin arrives where you need it, ready to start loading."],
-  ["Fill it, we collect","When you're done, we collect it and sort the waste responsibly."]
-];
-const GUIDES = [
-  ["Sizing","Choosing the right size",["Pick the bin size by the volume of your waste","If you're between sizes, go one up","Heavy waste like concrete needs a smaller bin"]],
-  ["Placement","Where to put your bin",["Choose flat, clear, easy-to-reach ground","Keep overhead wires and branches in mind","Public land may need a council permit"]],
-  ["Loading","Loading it properly",["Keep waste level with the sides, not above","Break down bulky items to save space","Keep banned items out to avoid extra charges"]]
-];
+/* header shadow */
+const hdr=$('#hdr');const onS=()=>hdr.classList.toggle('stuck',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
 
-const FAQ=[["How do I choose the right skip size?", "Think about how much waste you have and what it's made of. Small clear-outs suit the 2–4m³ bins, renovations suit 6–8m³, and building work usually needs 9–12m³. If you're between sizes, go up one. Tell us about the job in the quote form and we'll recommend one."], ["What can I put in a skip bin?", "Most household, garden and building waste is fine, including furniture, green waste, timber, plasterboard and general renovation debris. Items like asbestos, gas bottles, paint and liquids, chemicals, batteries and food waste can't go in."], ["Can I put concrete, bricks or soil in the bin?", "Yes, but these materials are very heavy, so they're usually loaded into smaller bins to stay within safe weight limits. Let us know what you're disposing of and we'll point you to the right size."], ["Do I need a permit to place a bin?", "If the bin stays on your own property, usually not. If it needs to go on a road, footpath or nature strip, your local council may require a permit. Check with your council before booking."], ["How long can I keep the bin?", "Hire periods depend on the size and your job. Tell us how long you expect the project to take when you request a quote and we'll work it out with you."], ["Can I hire equipment with my bin?", "Yes. We can add equipment such as mini excavators, a track loader, a mini dumper, wheelbarrows and trolleys to your hire. Select equipment in the quote form."]];
+/* drawer */
+const dr=$('#drawer'),mo=$('#menuOpen');
+const setDr=o=>{dr.classList.toggle('open',o);dr.setAttribute('aria-hidden',!o);mo.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';if(o)$('#menuClose').focus();else mo.focus({preventScroll:true});};
+mo.onclick=()=>setDr(true);$('#menuClose').onclick=()=>setDr(false);$('#drawerScrim').onclick=()=>setDr(false);
+$$('#drawer nav a,#drawer .ft a').forEach(a=>a.addEventListener('click',()=>{dr.classList.remove('open');document.body.style.overflow='';}));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&dr.classList.contains('open'))setDr(false);});
 
-/* =================== helpers =================== */
-const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
-const ARR='<svg viewBox="0 0 16 16"><use href="#i-arrow"/></svg>';
-const CHK='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="8"/><path d="M6.4 10.2l2.5 2.5 4.6-5"/></svg>';
-const CRS='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="10" cy="10" r="8"/><path d="M7 7l6 6M13 7l-6 6"/></svg>';
+/* hero slider */
+(()=>{const sl=$$('.slide'),ds=$$('#dashes button');let i=0,t,paused=false;
+ const go=n=>{i=(n+sl.length)%sl.length;sl.forEach((s,k)=>{s.classList.toggle('on',k===i);});ds.forEach((d,k)=>d.classList.toggle('on',k===i));};
+ const play=()=>{clearInterval(t);t=setInterval(()=>{if(!paused&&!document.hidden)go(i+1);},6000);};
+ ds.forEach((d,k)=>d.onclick=()=>{go(k);play();});
+ const b=$('#banner');b.addEventListener('mouseenter',()=>paused=true);b.addEventListener('mouseleave',()=>paused=false);
+ let x0=null;b.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});
+ b.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50){go(i+(dx<0?1:-1));play();}x0=null;});
+ play();})();
 
-/* skip bin illustration: size scales width, optional debris load */
-let _uid=0;
-function binSVG(m, o={}){
-  const id='b'+(++_uid), load=o.load, label=o.label!==false;
-  return `<svg class="${o.cls||''}" viewBox="0 0 240 ${load?190:150}" role="img" aria-label="${m} cubic metre skip bin" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="${id}a" x1="0" x2="1"><stop offset="0" stop-color="#F6B91F"/><stop offset=".55" stop-color="#F2A900"/><stop offset="1" stop-color="#D98F00"/></linearGradient>
-    <linearGradient id="${id}b" x1="0" x2="1"><stop offset="0" stop-color="#0000" /><stop offset="1" stop-color="#0003"/></linearGradient>
-  </defs>
-  <g transform="translate(0 ${load?40:0})">
-    ${load?`<g>
-      <ellipse cx="78" cy="30" rx="34" ry="24" fill="#3a4a40"/><ellipse cx="70" cy="22" rx="14" ry="8" fill="#ffffff14"/>
-      <ellipse cx="128" cy="22" rx="30" ry="22" fill="#566a5d"/><ellipse cx="120" cy="14" rx="12" ry="7" fill="#ffffff18"/>
-      <ellipse cx="176" cy="30" rx="32" ry="22" fill="#2f3d35"/>
-      <rect x="40" y="8" width="108" height="9" rx="2" fill="#C9A878" transform="rotate(-14 94 12)"/>
-      <rect x="110" y="2" width="96" height="9" rx="2" fill="#B58D5C" transform="rotate(10 158 6)"/>
-    </g>`:''}
-    <path d="M10 34H230L206 130H34Z" fill="url(#${id}a)"/>
-    <path d="M10 34H230L206 130H34Z" fill="url(#${id}b)"/>
-    <g stroke="#9A6A00" stroke-opacity=".45" stroke-width="2.4"><path d="M62 38L70 128M96 38L100 128M130 38L130 128M164 38L160 128M198 38L190 128"/></g>
-    <rect x="3" y="24" width="234" height="15" rx="4" fill="#C98400"/><rect x="3" y="24" width="234" height="5" rx="2" fill="#FFD36A" fill-opacity=".55"/>
-    <path d="M36 116H204L206 130H34Z" fill="#17291F"/>
-    <g fill="#F2A900"><path d="M48 116l10 0-6 14-10 0z"/><path d="M76 116l10 0-6 14-10 0z"/><path d="M104 116l10 0-6 14-10 0z"/><path d="M132 116l10 0-6 14-10 0z"/><path d="M160 116l10 0-6 14-10 0z"/><path d="M188 116l10 0-6 14-10 0z"/></g>
-    <rect x="28" y="130" width="184" height="9" rx="3" fill="#17291F"/>
-    <rect x="44" y="139" width="14" height="6" rx="2" fill="#0d1711"/><rect x="182" y="139" width="14" height="6" rx="2" fill="#0d1711"/>
-    <rect x="6" y="44" width="10" height="22" rx="3" fill="#C98400"/><rect x="224" y="44" width="10" height="22" rx="3" fill="#C98400"/>
-    ${label?`<text x="120" y="92" text-anchor="middle" font-family="Montserrat,Inter Tight,sans-serif" font-weight="700" font-size="30" fill="#17291F" fill-opacity=".85">${m}m³</text>`:''}
-  </g></svg>`;
+/* sizes */
+const SIZES=[
+ {v:2,f:"Bathroom refits, small clear-outs",d:"A compact skip for tight driveways and small jobs.",bags:30},
+ {v:4,f:"Garage, shed or garden clear-ups",d:"A popular all-round size for one-room jobs and heavy waste.",bags:60},
+ {v:6,f:"Kitchen refits and house clear-outs",d:"Plenty of room for a kitchen strip-out or a whole-house tidy.",bags:90},
+ {v:8,f:"Full house clear-outs, extensions",d:"For bigger renovations where waste builds up fast.",bags:120},
+ {v:10,f:"Roofing, large renovations",d:"Handles bulky waste from larger projects and light site work.",bags:150},
+ {v:12,f:"Building sites and demolition",d:"The largest skip, for major projects and a lot of bulky waste.",bags:180}];
+const skipSVG=(v,w)=>{const s=Math.sqrt(v/12);const W=w||(70+130*s);return `<svg viewBox="0 0 120 60" width="${W}" fill="none"><path d="M4 16h112l-20 38H24z" fill="#0D94EE"/><path d="M12 8h96l8 8H4z" fill="#0A5E99"/><path d="M34 22l8 22M60 22v22M86 22l-8 22" stroke="#fff" stroke-opacity=".35" stroke-width="2"/></svg>`;};
+const card=s=>`<article class="sz rv" data-v="${s.v}"><span class="tag">Suggested</span><div class="art">${skipSVG(s.v)}</div><h3>${s.v}m<sup>3</sup></h3><div class="for">${s.f}</div><p>${s.d}</p><ul><li><span>Roughly</span><b>${s.bags} bin bags</b></li></ul><a class="lnk" href="contact.html#quote" data-size="${s.v}">Quote ${s.v}m3</a></article>`;
+$('#sizeGrid').innerHTML=SIZES.map(card).join('');
+$('#sizePrev').innerHTML=SIZES.filter(s=>[4,6,8].includes(s.v)).map(card).join('');
+$('#qSizes').innerHTML=SIZES.map((s,i)=>`<label><input type="radio" name="size" value="${s.v}m3"${i===2?' checked':''}><span>${s.v}m&sup3;</span></label>`).join('')+`<label><input type="radio" name="size" value="Not sure"><span>Not sure</span></label>`;
+const setQ=v=>{const r=$(`#qSizes input[value="${v}m3"]`)||$(`#qSizes input[value="Not sure"]`);r.checked=true;};
+document.addEventListener('click',e=>{const a=e.target.closest('[data-size]');if(a)setQ(a.dataset.size);});
+
+/* picker */
+const JOBS=[["Bathroom refit",2,"A bathroom strip-out is small and fits well in the smallest skip.",""],["Garage or shed",4,"Old shelving, boxes and bulky junk fit nicely in a 4m3 skip.",""],["Garden clear-up",4,"Hedge cuttings and branches fill a skip loosely, so a mid-size one works.",""],["Kitchen refit",6,"Units, worktops and flooring from a kitchen add up quickly.",""],["Whole-house clear-out",8,"Furniture, mattresses and a lot of boxes call for a larger skip.",""],["Roof or extension",10,"Roofing and building waste is bulky and heavy, so go big.",""],["Building site",12,"Ongoing site waste suits the largest skip.",""],["Soil, brick or rubble",4,"Heavy waste is limited by weight, not space, so a smaller skip is the safe choice.","Heavy waste: do not fill beyond the level line, and tell us what is going in."]];
+$('#jobs').innerHTML=JOBS.map((j,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===3}">${j[0]}</button>`).join('');
+const pick=i=>{const j=JOBS[i],s=SIZES.find(x=>x.v===j[1]);
+ $$('#jobs button').forEach((b,k)=>b.setAttribute('aria-pressed',k===i));
+ $('#rVol').innerHTML=`${j[1]}<span>m</span><sup>3</sup>`;$('#rWhy').textContent=j[2];
+ $('#rArt').innerHTML=skipSVG(j[1],110);
+ const w=$('#rWarn');w.textContent=j[3];w.classList.toggle('show',!!j[3]);
+ $('#rBook').textContent=`Quote ${j[1]}m3`;$('#rBook').dataset.size=j[1];
+ $$('.sz').forEach(c=>c.classList.toggle('pick',+c.dataset.v===j[1]));};
+$('#jobs').onclick=e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i);};pick(3);
+
+/* waste tabs */
+$('#wtabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;$$('#wtabs button').forEach(x=>x.setAttribute('aria-selected',x===b));$$('.tabp').forEach(p=>p.hidden=p.dataset.p!==b.dataset.t);};
+
+/* FAQ: one open at a time */
+$$('.acc details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)$$('.acc details').forEach(o=>{if(o!==d)o.open=false;});}));
+
+/* form */
+const form=$('#qform');
+form.addEventListener('submit',e=>{e.preventDefault();let ok=true;
+ const chk=(id,test)=>{const el=$(id),f=el.closest('.f'),v=test(el.value.trim());f.classList.toggle('bad',!v);if(!v)ok=false;};
+ chk('#q-name',v=>v.length>1);chk('#q-phone',v=>v.replace(/\D/g,'').length>=7);chk('#q-email',v=>/^\S+@\S+\.\S+$/.test(v));
+ if(!ok){const b=$('.f.bad input');b&&b.focus();return;}
+ if(CONFIG.formEmail){form.action='https://formsubmit.co/'+CONFIG.formEmail;form.method='POST';form.submit();return;}
+ form.style.display='none';$('#thanks').classList.add('show');});
+$('#again').onclick=()=>{form.reset();setQ(6);form.style.display='';$('#thanks').classList.remove('show');};
+
+/* reveal on scroll */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+$$('.rv').forEach(el=>io.observe(el));
+/* page router (hash) */
+const ALIAS={quote:'contact',picker:'sizes',why:'about',process:'about',top:'home','':'home'};
+const PAGES=$$('.page');
+function route(){
+  let h=decodeURIComponent(location.hash.slice(1));let key='home';
+  let pg=PAGES.find(p=>p.dataset.page===key);const target=pg?h:'';if(!pg){pg=PAGES[0];key='home';}
+  PAGES.forEach(p=>p.hidden=p!==pg);
+  document.title=(key==='home'?'Value Skip Bin | Skip Hire for Homes, Builders and Businesses':pg.dataset.title+' | Value Skip Bin');
+  $$('.nav a').forEach(a=>{const on=(a.getAttribute('href')||'')==={home:'index.html',sizes:'skip-sizes.html',waste:'what-goes-in.html',about:'about.html',faq:'faq.html',contact:'contact.html'}[key];a.classList.toggle('cur',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');});
+  const t=target&&target!==key?document.getElementById(target):null;
+  if(t)t.scrollIntoView({behavior:'instant',block:'start'});else window.scrollTo({top:0,behavior:'instant'});
+  $$('.rv:not(.in)',pg).forEach(el=>{io.unobserve(el);io.observe(el);});
 }
-function scene(sizes=[6]){ return sizes.map(m=>binSVG(m,{label:true,cls:'scene'})).join(''); }
 
-/* =================== render =================== */
-// hero + art panels
-$('#heroBin').innerHTML = binSVG(12,{load:true});
-$('#artA').innerHTML = binSVG(6,{load:true,cls:'scene'});
-$('#artB').innerHTML = `<div class="row">${[2,3,4,6,8,12].map(m=>binSVG(m,{label:false}).replace('<svg ',`<svg style="flex:${(0.6+m/5).toFixed(2)}" `)).join('')}</div>`;
-$('#artC').innerHTML = binSVG(12,{label:false});
-
-// sizes
-$('#filters').innerHTML = FILTERS.map(([k,l],i)=>`<button data-f="${k}" class="${i?'':'on'}">${l}</button>`).join('');
-$('#sizeGrid').innerHTML = SIZES.map((s,i)=>`
-  <article class="size-item rv d${(i%4)+1}" data-cats="${s.cats.join(' ')}">
-    <div class="size-media">
-      <div class="bg"></div>
-      ${s.badge?`<span class="svc-badge">${s.badge}</span>`:''}
-      <span class="size-num">${s.m}<sup>m³</sup></span>
-      <div class="binw" style="left:${24-s.m*1}%;right:${24-s.m*1}%">${binSVG(s.m,{label:false})}</div>
-      <div class="svc-over"><h3>${s.title}</h3>
-        <a class="btn btn-cream btn-sm" href="#quoteForm" data-size="${s.m}m³" style="margin-top:18px">Get a quote ${''}<span class="dot-circle" style="width:26px;height:26px">${ARR}</span></a></div>
-    </div>
-    <div class="svc-body"><p>${s.text}</p></div>
-  </article>`).join('');
-$$('#filters button').forEach(b=>b.onclick=()=>{
-  $$('#filters button').forEach(x=>x.classList.toggle('on',x===b));
-  const f=b.dataset.f;
-  $$('.size-item').forEach(it=>it.classList.toggle('hide', f!=='all' && !it.dataset.cats.split(' ').includes(f)));
-});
-
-// waste
-$('#okList').innerHTML = WASTE_OK.map(([a,b])=>`<li>${CHK}<span>${a}<small>${b}</small></span></li>`).join('');
-$('#noList').innerHTML = WASTE_NO.map(([a,b])=>`<li>${CRS}<span>${a}<small>${b}</small></span></li>`).join('');
-
-// equipment
-$('#equipList').innerHTML = EQUIP.map(([n,w],i)=>`<li class="rv"><a href="#quoteForm" data-need="Equipment hire"><span class="num">0${i+1}</span><span class="name">${n}<span class="what">${w}</span></span><span class="dot-circle">${ARR}</span></a></li>`).join('');
-
-// process carousel
-$('#revSlides').innerHTML = STEPS.map(([t,x],i)=>`<div class="rev-slide ${i?'':'on'}"><span class="step-n">0${i+1}</span><blockquote>${t}</blockquote><p>${x}</p></div>`).join('');
-let ri=0, rt; const slides=$$('.rev-slide');
-function showRev(n){ ri=(n+slides.length)%slides.length; slides.forEach((s,i)=>s.classList.toggle('on',i===ri)); $('#revCount').textContent=`0${ri+1} / 0${slides.length}`; }
-function autoRev(){ clearInterval(rt); rt=setInterval(()=>showRev(ri+1),6500); }
-$('#revPrev').onclick=()=>{showRev(ri-1);autoRev()}; $('#revNext').onclick=()=>{showRev(ri+1);autoRev()}; autoRev();
-
-// guides
-$('#guideGrid').innerHTML = GUIDES.map(([tag,t,l],i)=>`<article class="guide rv d${i+1}"><span class="tag">${tag}</span><h3>${t}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
-
-// faq
-$('#faqList').innerHTML = FAQ.map(([q,a])=>`<div class="faq rv"><button aria-expanded="false"><span>${q}</span><i class="pm"></i></button><div class="ans"><div><p>${a}</p></div></div></div>`).join('');
-$$('.faq button').forEach(b=>b.onclick=()=>{ const f=b.parentElement, o=!f.classList.contains('open'); $$('.faq').forEach(x=>{x.classList.remove('open');$('button',x).setAttribute('aria-expanded','false')}); if(o){f.classList.add('open');b.setAttribute('aria-expanded','true')} });
-
-/* =================== behaviour =================== */
-const hdr=$('#hdr');
-const onScroll=()=>{ hdr.classList.toggle('solid', scrollY>innerHeight*0.82-88); const p=$('#heroBin'); if(p&&scrollY<innerHeight) p.style.transform=`translateY(${scrollY*.12}px)`; };
-addEventListener('scroll',onScroll,{passive:true}); onScroll();
-$('#menuBtn').onclick=()=>$('#mobileNav').classList.add('open');
-$('#menuClose').onclick=()=>$('#mobileNav').classList.remove('open');
-$$('#mobileNav a').forEach(a=>a.onclick=()=>$('#mobileNav').classList.remove('open'));
-
-const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)} }),{threshold:.14,rootMargin:'0px 0px -6% 0px'});
-const observe=()=>$$('.rv,#heroTitle').forEach(el=>{ if(!el.classList.contains('in')) io.observe(el) });
-observe(); setTimeout(()=>$('#heroTitle').classList.add('in'),150);
-$$('.hero .rv').forEach((e,i)=>setTimeout(()=>e.classList.add('in'),350+i*140));
-$('.rating-chip').classList.add('in');
-
-// quote buttons prefill the form
-document.addEventListener('click',e=>{
-  const a=e.target.closest('[data-size],[data-need]'); if(!a) return;
-  if(a.dataset.size){ $('#f-size').value=a.dataset.size; $('#f-need').value='Skip bin'; }
-  if(a.dataset.need){ $('#f-need').value=a.dataset.need; }
-});
-
-// form
-const form=$('#quoteForm'), msg=$('#formMsg');
-function say(t,bad){ msg.textContent=t; msg.classList.add('show'); msg.style.background=bad?'#FBE9E7':''; msg.style.color=bad?'#8C1D18':''; }
-form.addEventListener('submit',async e=>{
-  e.preventDefault(); msg.classList.remove('show');
-  $$('.err',form).forEach(x=>x.classList.remove('err'));
-  const name=$('#f-name'), phone=$('#f-phone'), email=$('#f-email'); let bad=[];
-  if(name.value.trim().length<2) bad.push(name);
-  if(phone.value.replace(/\D/g,'').length<7) bad.push(phone);
-  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.value.trim())) bad.push(email);
-  if(bad.length){ bad.forEach(x=>x.classList.add('err')); bad[0].focus(); say('Please check your name, phone number and email.',true); return; }
-  const btn=$('#f-submit'); btn.disabled=true;
-  try{
-    if(FORM_EMAIL){
-      const r=await fetch('https://formsubmit.co/ajax/'+FORM_EMAIL,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(form)});
-      if(!r.ok) throw 0;
-    }
-    say('Thanks '+name.value.trim().split(' ')[0]+'! Your quote request is in. We\'ll be in touch shortly.');
-    form.reset();
-  }catch(_){ say('Something went wrong sending your request. Please try again in a moment.',true); }
-  btn.disabled=false;
-});
+route();
 </script>
 </body>
 </html>

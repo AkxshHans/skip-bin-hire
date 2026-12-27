@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Value Skip Bin | Skip Hire for Homes, Builders and Businesses</title>
+<meta name="claude:search" content="Multi-page marketing website for Value Skip Bin, a skip hire company, with pages for skip sizes, what goes in a skip, about, FAQ and a quote form. A sliding photo hero, a skip size guide with a job-based size picker, what can and cannot go in a skip, how booking works, FAQs and a quote form. Clean white and sky-blue corporate design with pill buttons, like a waste management company site.">
+<meta name="description" content="Answers about skip sizes, loading, permits and what cannot go in a skip.">
+<meta name="theme-color" content="#44A5DF">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/favicon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Design plan: Renier-style corporate waste-services layout. Sky-blue top bar and footer, white header, pale-blue pill buttons, grey card band.
+   Layout: 1270px container, banner hero with slider, two-column About with giant mark, 3 flat cards, four-column footer. */
+:root{
+  --sky:#44A5DF; --sky2:#5EB1E3; --sky3:#51ABE1; --brand:#0D94EE; --deep:#0A5E99;
+  --pale:#8FD4FF; --mist:#E1F4FF; --bg:#FFFFFF; --grey:#F7F8F8; --line:#E3E7EA;
+  --ink:#1D1D1D; --ink2:#4B5258; --ink3:#7A838B;
+  --font:"Albert Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --wrap:1270px; --gut:48px; --hdr:88px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hdr) + 12px);-webkit-text-size-adjust:100%}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);font-size:16px;line-height:1.6;font-weight:400;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+h1,h2,h3,h4{font-weight:400;letter-spacing:-.015em;line-height:1.15;text-wrap:balance}
+:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:6px}
+.wrap{max-width:calc(var(--wrap) + var(--gut)*2);margin:0 auto;padding:0 var(--gut)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media (max-width:900px){:root{--gut:20px;--hdr:70px}}
+</style>
+</head>
+<body>
+
+<a class="sr" href="#main">Skip to content</a>
+
+<!-- TOP BAR -->
+<style>
+.top{background:var(--sky);color:#fff;font-size:13px;height:44px}
+.top .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.top span,.top a{opacity:.96}
+.top .sep{margin:0 12px;opacity:.6}
+.top .r a{display:inline-flex;gap:8px;align-items:center}
+.top .r a:hover{opacity:1;text-decoration:underline}
+@media (max-width:700px){.top{height:auto;padding:8px 0;font-size:12px}.top .r{display:none}.top .wrap{justify-content:center;text-align:center}}
+</style>
+<div class="top">
+  <div class="wrap">
+    <div class="l" id="topLeft"><span>Skip hire for homes, builders and businesses</span><span class="sep">|</span><span>Quotes on request</span></div>
+    <div class="r"><a href="contact.html">Get a quote
+      <svg width="20" height="14" viewBox="0 0 20 14" fill="none" stroke="#fff" stroke-width="1.3"><path d="M1 3h18l-3 9H4z"/><path d="M1 3l1.5-2h15L19 3"/></svg></a></div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<style>
+.hdr{position:sticky;top:0;z-index:60;background:#fff;height:var(--hdr);transition:box-shadow .3s}
+.hdr.stuck{box-shadow:0 1px 0 var(--line),0 8px 24px -16px rgba(10,60,100,.25)}
+.hdr .wrap{height:100%;display:flex;align-items:center;gap:36px}
+.logo{display:block;flex:none}
+.logo img{height:46px;width:auto}
+.nav{display:flex;gap:2px;margin-right:auto}
+.nav>li{list-style:none;position:relative}
+.nav>li>a,.nav>li>button{display:flex;align-items:center;gap:7px;padding:8px 13px;font-size:14.5px;border-radius:8px;white-space:nowrap}
+.nav>li:hover>a,.nav>li:focus-within>a{background:var(--grey)}
+.nav>li>a.cur{background:var(--mist)}
+.nav svg{width:9px;height:6px;transition:transform .25s}
+.nav>li:hover svg,.nav>li:focus-within svg{transform:rotate(180deg)}
+.dd{display:none;position:absolute;top:100%;left:0;min-width:240px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px;box-shadow:0 20px 40px -20px rgba(10,60,100,.35);opacity:0;visibility:hidden;transform:translateY(6px);transition:.22s}
+.nav>li:hover .dd,.nav>li:focus-within .dd{opacity:1;visibility:visible;transform:none}
+.dd a{display:block;padding:10px 12px;border-radius:7px;font-size:14.5px}
+.dd a small{display:block;color:var(--ink3);font-size:12.5px;line-height:1.4}
+.dd a:hover{background:var(--mist)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:46px;padding:0 28px;border-radius:999px;background:var(--pale);color:var(--ink);font-size:15px;border:1px solid var(--pale);transition:background .25s,transform .25s,border-color .25s;white-space:nowrap;cursor:pointer}
+.btn:hover{background:#7fcbfa;transform:translateY(-1px)}
+.btn.alt{background:var(--mist);border-color:#bfe6ff}
+.btn.alt:hover{background:#d2eeff}
+.btn.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.dark:hover{background:#000}
+.btn.sm{height:42px;padding:0 24px}
+.hdr .acts{display:flex;align-items:center;gap:14px}
+.menu-btn{display:inline-flex;align-items:center;gap:12px;font-size:14.5px;padding:8px 0 8px 10px}
+.menu-btn i{display:block;width:22px;height:2px;background:var(--ink);position:relative;box-shadow:0 -7px 0 var(--ink),0 7px 0 var(--ink)}
+@media (max-width:1180px){.nav{display:none}.hdr .wrap{justify-content:space-between}}
+@media (max-width:900px){.logo img{height:38px}.hdr .acts .btn{display:none}}
+</style>
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Value Skip Bin home"><img src="img/logo.png" alt="Value Skip Bin" width="1029" height="238"></a>
+    <ul class="nav" aria-label="Main">
+      <li><a href="about.html">About</a></li><li><a href="skip-sizes.html">Skip Sizes</a></li><li><a href="what-goes-in.html">What Goes In</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="acts">
+      <a class="btn sm" href="contact.html">Book a skip</a>
+      <a class="btn sm alt" href="skip-sizes.html">Find my size</a>
+      <button class="menu-btn" id="menuOpen" aria-expanded="false" aria-controls="drawer">Menu <i></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- MENU DRAWER -->
+<style>
+.drawer{position:fixed;inset:0;z-index:100;visibility:hidden;pointer-events:none}
+.drawer .scrim{position:absolute;inset:0;background:rgba(10,40,70,.45);opacity:0;transition:opacity .35s}
+.drawer .panel{position:absolute;top:0;right:0;bottom:0;width:min(520px,100%);background:var(--sky2);color:#fff;padding:28px 40px 40px;transform:translateX(100%);transition:transform .5s cubic-bezier(.2,.8,.2,1);overflow:auto;display:flex;flex-direction:column}
+.drawer.open{visibility:visible;pointer-events:auto}
+.drawer.open .scrim{opacity:1}.drawer.open .panel{transform:none}
+.drawer .hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:34px}
+.drawer .hd img{height:36px;width:auto}
+.drawer .x{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.55);position:relative}
+.drawer .x::before,.drawer .x::after{content:"";position:absolute;left:12px;top:21px;width:18px;height:1.5px;background:#fff;transform:rotate(45deg)}
+.drawer .x::after{transform:rotate(-45deg)}
+.drawer nav a{display:flex;justify-content:space-between;align-items:center;font-size:30px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.25);letter-spacing:-.01em}
+.drawer nav a span{font-size:14px;opacity:.8}
+.drawer nav a:hover{padding-left:8px;transition:padding .25s}
+.drawer .ft{margin-top:auto;padding-top:30px;display:flex;gap:12px;flex-wrap:wrap}
+.drawer .btn.alt{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.drawer .btn.alt:hover{background:rgba(255,255,255,.14)}
+.drawer .mark{position:absolute;right:-90px;bottom:-30px;width:520px;opacity:.07;pointer-events:none}
+</style>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="scrim" id="drawerScrim"></div>
+  <aside class="panel" role="dialog" aria-label="Site menu">
+    <div class="hd"><img src="img/logo-white.png" alt="Value Skip Bin"><button class="x" id="menuClose" aria-label="Close menu"></button></div>
+    <nav>
+      <a href="index.html">Home <span>01</span></a>
+      <a href="about.html">About <span>02</span></a>
+      <a href="skip-sizes.html">Skip sizes <span>03</span></a>
+      <a href="what-goes-in.html">What goes in <span>04</span></a>
+      <a href="faq.html">FAQ <span>05</span></a>
+      <a href="contact.html">Contact <span>06</span></a>
+    </nav>
+    <div class="ft"><a class="btn" href="contact.html">Book a skip</a><a class="btn alt" href="skip-sizes.html">See sizes</a></div>
+    <img class="mark" src="img/mark-white.png" alt="">
+  </aside>
+</div>
+
+<main id="main">
+<span id="top"></span>
+
+<style>
+.pghead{padding:0 var(--gut);max-width:calc(var(--wrap) + var(--gut)*2);margin:0 auto}
+.pghead .b{position:relative;border-radius:8px;overflow:hidden;background:linear-gradient(100deg,#0a6aa8 0%,#1b82c6 50%,#44A5DF 100%);color:#fff;padding:64px clamp(24px,8%,150px) 60px;min-height:250px;display:flex;flex-direction:column;justify-content:flex-end}
+.pghead .mk{position:absolute;right:-30px;bottom:-40px;width:430px;opacity:.12;pointer-events:none}
+.crumb{font-size:13.5px;opacity:.9;margin-bottom:16px;position:relative}
+.crumb a{text-decoration:underline;text-underline-offset:3px}
+.pghead h1{font-size:clamp(34px,4.4vw,54px);letter-spacing:-.025em;margin-bottom:12px;position:relative}
+.pghead p{max-width:520px;font-size:17px;opacity:.95;position:relative}
+@media (max-width:700px){.pghead .b{padding:44px 24px 36px;min-height:210px}.pghead .mk{width:300px}}
+</style>
+<div class="page" data-page="faq" data-title="FAQ">
+<section class="pghead"><div class="b"><img class="mk" src="img/mark-white.png" alt=""><div class="crumb"><a href="index.html">Home</a> &nbsp;/&nbsp; FAQ</div><h1>Questions we get asked</h1><p>Quick answers about sizes, loading and permits.</p></div></section>
+<!-- FAQ -->
+<style>
+.faq .grid{display:grid;grid-template-columns:4fr 7fr;gap:80px}
+.faq h2{font-size:clamp(28px,3.2vw,40px);margin:16px 0 18px}
+.faq .lead{color:var(--ink2);max-width:380px;margin-bottom:28px}
+.acc details{border-bottom:1px solid var(--line)}
+.acc details:first-child{border-top:1px solid var(--line)}
+.acc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;font-size:19px;transition:color .2s}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary:hover{color:var(--brand)}
+.acc summary i{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);position:relative;transition:.3s}
+.acc summary i::before,.acc summary i::after{content:"";position:absolute;left:8px;top:14px;width:12px;height:1.5px;background:currentColor;transition:transform .3s}
+.acc summary i::after{transform:rotate(90deg)}
+.acc details[open] summary i{background:var(--pale);border-color:var(--pale);color:var(--ink)}
+.acc details[open] summary i::after{transform:rotate(0)}
+.acc .a{padding:0 50px 24px 0;color:var(--ink2);max-width:640px}
+@media (max-width:1000px){.faq .grid{grid-template-columns:1fr;gap:28px}.acc summary{font-size:17px}}
+</style>
+<section class="sec faq" id="faq"><div class="wrap grid">
+  <div class="rv"><div class="eyebrow">FAQ</div><h2>Questions we get asked</h2><p class="lead">Cannot see your question? Send it with the quote form and we will come back to you.</p><a class="btn alt" href="contact.html#quote">Ask a question</a></div>
+  <div class="acc rv d1">
+    <details open><summary>How do I choose the right skip size?<i></i></summary><div class="a">Use the size picker above, or tell us about the job in the quote form. As a rule, it is better to size up slightly than to need a second skip. Heavy waste such as soil and rubble is the exception and needs a smaller skip.</div></details>
+    <details><summary>How full can I fill the skip?<i></i></summary><div class="a">Fill it level with the top and make sure nothing sticks out above the sides. An overloaded skip cannot be lifted safely, so we may ask you to remove the excess before collection.</div></details>
+    <details><summary>Can I mix different types of waste?<i></i></summary><div class="a">General household and builders' waste can usually go together. Tell us what you expect to put in when you book, because some loads, like soil and rubble, are handled separately.</div></details>
+    <details><summary>Do I need a permit to put the skip on the road?<i></i></summary><div class="a">If the skip has to stand on a public road or pavement, a permit from your local council is usually needed. If it fits on your own driveway or land, you normally do not need one. We can advise when you book.</div></details>
+    <details><summary>How long can I keep the skip?<i></i></summary><div class="a">The hire period is agreed with you when you book, and we collect when you tell us it is full or the job is done.</div></details>
+    <details><summary>What cannot go in a skip?<i></i></summary><div class="a">Asbestos, gas bottles, paint and chemicals, batteries, tyres and medical waste are not accepted. Check with us before booking if you are unsure about an item.</div></details>
+  </div>
+</div></section>
+
+</div>
+</main>
+
+<!-- FOOTER -->
+<style>
+.foot{background:var(--sky2);color:#fff;position:relative;overflow:hidden;padding:90px 0 0}
+.foot .mk{position:absolute;left:-140px;top:-90px;width:900px;opacity:.09;pointer-events:none}
+.foot .g{display:grid;grid-template-columns:4fr 3fr 3fr 3fr;gap:50px;position:relative}
+.foot .lg{height:46px;width:auto;margin-bottom:28px}
+.foot .about{max-width:330px;font-size:17px;line-height:1.65}
+.foot h4{font-size:24px;margin-bottom:18px}
+.foot ul{list-style:none}
+.foot li a{display:inline-block;padding:3px 0;font-size:15px;opacity:.95;transition:opacity .2s,transform .2s}
+.foot li a:hover{opacity:1;text-decoration:underline;transform:translateX(3px)}
+.foot .bot{margin-top:130px;padding:24px 0 30px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13.5px;color:rgba(20,50,80,.8);position:relative}
+.credit{display:inline-flex;align-items:center;gap:10px;transition:opacity .2s}
+.credit img{width:26px;height:26px;border-radius:50%}
+.credit:hover{opacity:.7}
+@media (max-width:1000px){.foot .g{grid-template-columns:1fr 1fr;gap:40px}.foot .g>div:first-child{grid-column:1/-1}.foot .about{max-width:420px}.foot{padding-top:64px}.foot .bot{margin-top:70px}}
+@media (max-width:520px){.foot .g{grid-template-columns:1fr 1fr}.foot .mk{width:600px}.foot .bot{padding-bottom:96px}}
+</style>
+<footer class="foot">
+  <img class="mk" src="img/mark-white.png" alt="">
+  <div class="wrap">
+    <div class="g">
+      <div><img class="lg" src="img/logo-white.png" alt="Value Skip Bin"><p class="about">Skip hire for homes, builders and businesses. Pick a size, tell us what's going in, and we deliver and collect.</p></div>
+      <div><h4>Skip hire</h4><ul><li><a href="skip-sizes.html">Skip sizes</a></li><li><a href="what-goes-in.html">What goes in</a></li><li><a href="contact.html">Book a skip</a></li></ul></div>
+      <div><h4>About</h4><ul><li><a href="about.html">Who we are</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="contact.html">Get a quote</a></li><li><a href="contact.html">Open an account</a></li></ul></div>
+    </div>
+    <div class="bot"><span>&copy; 2026 Value Skip Bin</span>
+      <a class="credit" href="https://www.instagram.com/buildwithakashhans/" target="_blank" rel="noopener"><img src="img/vainqueur-seal.png" alt="">Crafted by Vainqueur Agency</a></div>
+  </div>
+</footer>
+
+<!-- MOBILE BAR -->
+<style>
+.mbar{display:none}
+@media (max-width:900px){.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line)}.mbar .btn{flex:1;height:46px;padding:0 10px}}
+.rv{transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .rv{opacity:0;transform:translateY(22px)}
+.js .rv.in{opacity:1;transform:none}
+.js .sz.rv.in:hover,.js .wc.rv.in:hover{transform:translateY(-4px)}
+.d1{transition-delay:.1s!important}.d2{transition-delay:.2s!important}.d3{transition-delay:.3s!important}
+</style>
+<div class="mbar"><a class="btn alt" href="skip-sizes.html">Sizes</a><a class="btn" href="contact.html#quote">Get a quote</a></div>
+
+<script>
+document.documentElement.classList.add('js');
+const $=(s,r=document)=>r.querySelector(s)||document.createElement('div'),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+/* ===== editable details: set these and the site updates ===== */
+const CONFIG={phone:"",email:"",address:"",hours:"",formEmail:""};
+const CI=[["Phone",CONFIG.phone],["Email",CONFIG.email],["Address",CONFIG.address],["Hours",CONFIG.hours]].filter(x=>x[1]);
+if(CI.length){const c=$('#cinfo');c.hidden=false;c.innerHTML=CI.map(x=>`<li><b style="min-width:70px;color:var(--ink3)">${x[0]}</b>${x[1]}</li>`).join('');
+ const fc=$$('.foot h4').find(h=>h.textContent==='Contact').nextElementSibling;fc.insertAdjacentHTML('beforeend',CI.slice(0,3).map(x=>`<li style="font-size:15px;padding:3px 0">${x[1]}</li>`).join(''));}
+if(CONFIG.phone||CONFIG.email){$('#topLeft').innerHTML=[CONFIG.phone&&'Phone: '+CONFIG.phone,CONFIG.email&&'Email: '+CONFIG.email].filter(Boolean).join('<span class="sep">|</span>');}
+
+/* header shadow */
+const hdr=$('#hdr');const onS=()=>hdr.classList.toggle('stuck',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
+
+/* drawer */
+const dr=$('#drawer'),mo=$('#menuOpen');
+const setDr=o=>{dr.classList.toggle('open',o);dr.setAttribute('aria-hidden',!o);mo.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';if(o)$('#menuClose').focus();else mo.focus({preventScroll:true});};
+mo.onclick=()=>setDr(true);$('#menuClose').onclick=()=>setDr(false);$('#drawerScrim').onclick=()=>setDr(false);
+$$('#drawer nav a,#drawer .ft a').forEach(a=>a.addEventListener('click',()=>{dr.classList.remove('open');document.body.style.overflow='';}));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&dr.classList.contains('open'))setDr(false);});
+
+/* hero slider */
+(()=>{const sl=$$('.slide'),ds=$$('#dashes button');let i=0,t,paused=false;
+ const go=n=>{i=(n+sl.length)%sl.length;sl.forEach((s,k)=>{s.classList.toggle('on',k===i);});ds.forEach((d,k)=>d.classList.toggle('on',k===i));};
+ const play=()=>{clearInterval(t);t=setInterval(()=>{if(!paused&&!document.hidden)go(i+1);},6000);};
+ ds.forEach((d,k)=>d.onclick=()=>{go(k);play();});
+ const b=$('#banner');b.addEventListener('mouseenter',()=>paused=true);b.addEventListener('mouseleave',()=>paused=false);
+ let x0=null;b.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});
+ b.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50){go(i+(dx<0?1:-1));play();}x0=null;});
+ play();})();
+
+/* sizes */
+const SIZES=[
+ {v:2,f:"Bathroom refits, small clear-outs",d:"A compact skip for tight driveways and small jobs.",bags:30},
+ {v:4,f:"Garage, shed or garden clear-ups",d:"A popular all-round size for one-room jobs and heavy waste.",bags:60},
+ {v:6,f:"Kitchen refits and house clear-outs",d:"Plenty of room for a kitchen strip-out or a whole-house tidy.",bags:90},
+ {v:8,f:"Full house clear-outs, extensions",d:"For bigger renovations where waste builds up fast.",bags:120},
+ {v:10,f:"Roofing, large renovations",d:"Handles bulky waste from larger projects and light site work.",bags:150},
+ {v:12,f:"Building sites and demolition",d:"The largest skip, for major projects and a lot of bulky waste.",bags:180}];
+const skipSVG=(v,w)=>{const s=Math.sqrt(v/12);const W=w||(70+130*s);return `<svg viewBox="0 0 120 60" width="${W}" fill="none"><path d="M4 16h112l-20 38H24z" fill="#0D94EE"/><path d="M12 8h96l8 8H4z" fill="#0A5E99"/><path d="M34 22l8 22M60 22v22M86 22l-8 22" stroke="#fff" stroke-opacity=".35" stroke-width="2"/></svg>`;};
+const card=s=>`<article class="sz rv" data-v="${s.v}"><span class="tag">Suggested</span><div class="art">${skipSVG(s.v)}</div><h3>${s.v}m<sup>3</sup></h3><div class="for">${s.f}</div><p>${s.d}</p><ul><li><span>Roughly</span><b>${s.bags} bin bags</b></li></ul><a class="lnk" href="contact.html#quote" data-size="${s.v}">Quote ${s.v}m3</a></article>`;
+$('#sizeGrid').innerHTML=SIZES.map(card).join('');
+$('#sizePrev').innerHTML=SIZES.filter(s=>[4,6,8].includes(s.v)).map(card).join('');
+$('#qSizes').innerHTML=SIZES.map((s,i)=>`<label><input type="radio" name="size" value="${s.v}m3"${i===2?' checked':''}><span>${s.v}m&sup3;</span></label>`).join('')+`<label><input type="radio" name="size" value="Not sure"><span>Not sure</span></label>`;
+const setQ=v=>{const r=$(`#qSizes input[value="${v}m3"]`)||$(`#qSizes input[value="Not sure"]`);r.checked=true;};
+document.addEventListener('click',e=>{const a=e.target.closest('[data-size]');if(a)setQ(a.dataset.size);});
+
+/* picker */
+const JOBS=[["Bathroom refit",2,"A bathroom strip-out is small and fits well in the smallest skip.",""],["Garage or shed",4,"Old shelving, boxes and bulky junk fit nicely in a 4m3 skip.",""],["Garden clear-up",4,"Hedge cuttings and branches fill a skip loosely, so a mid-size one works.",""],["Kitchen refit",6,"Units, worktops and flooring from a kitchen add up quickly.",""],["Whole-house clear-out",8,"Furniture, mattresses and a lot of boxes call for a larger skip.",""],["Roof or extension",10,"Roofing and building waste is bulky and heavy, so go big.",""],["Building site",12,"Ongoing site waste suits the largest skip.",""],["Soil, brick or rubble",4,"Heavy waste is limited by weight, not space, so a smaller skip is the safe choice.","Heavy waste: do not fill beyond the level line, and tell us what is going in."]];
+$('#jobs').innerHTML=JOBS.map((j,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===3}">${j[0]}</button>`).join('');
+const pick=i=>{const j=JOBS[i],s=SIZES.find(x=>x.v===j[1]);
+ $$('#jobs button').forEach((b,k)=>b.setAttribute('aria-pressed',k===i));
+ $('#rVol').innerHTML=`${j[1]}<span>m</span><sup>3</sup>`;$('#rWhy').textContent=j[2];
+ $('#rArt').innerHTML=skipSVG(j[1],110);
+ const w=$('#rWarn');w.textContent=j[3];w.classList.toggle('show',!!j[3]);
+ $('#rBook').textContent=`Quote ${j[1]}m3`;$('#rBook').dataset.size=j[1];
+ $$('.sz').forEach(c=>c.classList.toggle('pick',+c.dataset.v===j[1]));};
+$('#jobs').onclick=e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i);};pick(3);
+
+/* waste tabs */
+$('#wtabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;$$('#wtabs button').forEach(x=>x.setAttribute('aria-selected',x===b));$$('.tabp').forEach(p=>p.hidden=p.dataset.p!==b.dataset.t);};
+
+/* FAQ: one open at a time */
+$$('.acc details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)$$('.acc details').forEach(o=>{if(o!==d)o.open=false;});}));
+
+/* form */
+const form=$('#qform');
+form.addEventListener('submit',e=>{e.preventDefault();let ok=true;
+ const chk=(id,test)=>{const el=$(id),f=el.closest('.f'),v=test(el.value.trim());f.classList.toggle('bad',!v);if(!v)ok=false;};
+ chk('#q-name',v=>v.length>1);chk('#q-phone',v=>v.replace(/\D/g,'').length>=7);chk('#q-email',v=>/^\S+@\S+\.\S+$/.test(v));
+ if(!ok){const b=$('.f.bad input');b&&b.focus();return;}
+ if(CONFIG.formEmail){form.action='https://formsubmit.co/'+CONFIG.formEmail;form.method='POST';form.submit();return;}
+ form.style.display='none';$('#thanks').classList.add('show');});
+$('#again').onclick=()=>{form.reset();setQ(6);form.style.display='';$('#thanks').classList.remove('show');};
+
+/* reveal on scroll */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+$$('.rv').forEach(el=>io.observe(el));
+/* page router (hash) */
+const ALIAS={quote:'contact',picker:'sizes',why:'about',process:'about',top:'home','':'home'};
+const PAGES=$$('.page');
+function route(){
+  let h=decodeURIComponent(location.hash.slice(1));let key='faq';
+  let pg=PAGES.find(p=>p.dataset.page===key);const target=pg?h:'';if(!pg){pg=PAGES[0];key='home';}
+  PAGES.forEach(p=>p.hidden=p!==pg);
+  document.title=(key==='home'?'Value Skip Bin | Skip Hire for Homes, Builders and Businesses':pg.dataset.title+' | Value Skip Bin');
+  $$('.nav a').forEach(a=>{const on=(a.getAttribute('href')||'')==={home:'index.html',sizes:'skip-sizes.html',waste:'what-goes-in.html',about:'about.html',faq:'faq.html',contact:'contact.html'}[key];a.classList.toggle('cur',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');});
+  const t=target&&target!==key?document.getElementById(target):null;
+  if(t)t.scrollIntoView({behavior:'instant',block:'start'});else window.scrollTo({top:0,behavior:'instant'});
+  $$('.rv:not(.in)',pg).forEach(el=>{io.unobserve(el);io.observe(el);});
+}
+
+route();
+</script>
+</body>
+</html>
